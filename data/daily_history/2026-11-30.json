@@ -1,0 +1,103 @@
+{
+  "date": "2026-11-30",
+  "editor_id": "codex-v1",
+  "title": "从电影市场到微塑料",
+  "picks": [
+    {
+      "id": 28443,
+      "url": "https://www.qdaily.org/articles/28443/",
+      "title": "中国电影市场很热，但如何保持增长已经成了一个问题",
+      "publish_date": "2016-06-20",
+      "bucket": "cn-trend",
+      "hotspot": "汪海林称我国电影市场断崖下跌",
+      "source": "60s-weibo"
+    },
+    {
+      "id": 44257,
+      "url": "https://www.qdaily.org/articles/44257/",
+      "title": "《查理九世》，这个属于 “10 后”的故事也要被改编成电影了",
+      "publish_date": "2017-08-20",
+      "bucket": "cn-trend",
+      "hotspot": "《查理九世》中有哪些细思恐极的细节？",
+      "source": "60s-zhihu"
+    },
+    {
+      "id": 46472,
+      "url": "https://www.qdaily.org/articles/46472/",
+      "title": "如何能了解一个更真实的斯大林？这套传记作品供你参考",
+      "publish_date": "2017-10-25",
+      "bucket": "cn-trend",
+      "hotspot": "如何评价刚播出的俄剧《斯大林》？",
+      "source": "60s-zhihu"
+    },
+    {
+      "id": 57578,
+      "url": "https://www.qdaily.org/articles/57578/",
+      "title": "除了扫地机器人之外，我们还能开发出更先进的家用机器人吗？",
+      "publish_date": "2018-10-25",
+      "bucket": "cn-trend",
+      "hotspot": "机器人万亿大市场要来了",
+      "source": "60s-weibo"
+    },
+    {
+      "id": 57558,
+      "url": "https://www.qdaily.org/articles/57558/",
+      "title": "超过 90% 的食盐中含有微塑料，污染最严重的亚洲含量也最高",
+      "publish_date": "2018-10-23",
+      "bucket": "global-trend",
+      "hotspot": "Microplastics in household dust",
+      "source": "hacker-news"
+    },
+    {
+      "id": 59363,
+      "url": "https://www.qdaily.org/articles/59363/",
+      "title": "气候变化之外，微塑料正成为北极另一个棘手的问题",
+      "publish_date": "2018-12-17",
+      "bucket": "global-trend",
+      "hotspot": "Microplastics in household dust",
+      "source": "hacker-news"
+    },
+    {
+      "id": 48473,
+      "url": "https://www.qdaily.org/articles/48473/",
+      "title": "为什么统治地球的是我们人类，而不是大猩猩？",
+      "publish_date": "2017-12-21",
+      "bucket": "longform"
+    },
+    {
+      "id": 47406,
+      "url": "https://www.qdaily.org/articles/47406/",
+      "title": "日本著名漆师赤木明登新书，分享了他眼中的美与生活",
+      "publish_date": "2017-11-20",
+      "bucket": "longform"
+    },
+    {
+      "id": 55897,
+      "url": "https://www.qdaily.org/articles/55897/",
+      "title": "“要我说音乐就是这样！”，一个合辑走过 35 年，见证了音乐和社会文化的什么变化？",
+      "publish_date": "2018-09-04",
+      "bucket": "longform"
+    },
+    {
+      "id": 47785,
+      "url": "https://www.qdaily.org/articles/47785/",
+      "title": "从史前时代开始，人类就已经紧密地联系在一起了？",
+      "publish_date": "2017-12-01",
+      "bucket": "longform"
+    },
+    {
+      "id": 17986,
+      "url": "https://www.qdaily.org/articles/17986/",
+      "title": "那个做音响的丹麦品牌 Bang & Olufsen 满 90 岁了，它靠的仅仅是颜值吗？| 好奇心商业史",
+      "publish_date": "2015-11-25",
+      "bucket": "longform"
+    },
+    {
+      "id": 48703,
+      "url": "https://www.qdaily.org/articles/48703/",
+      "title": "微波炉 50 年，它的样子一直没什么变化，但食品业和吃饭习惯都因它而改变  | 好奇心商业史",
+      "publish_date": "2018-01-03",
+      "bucket": "longform"
+    }
+  ]
+}
