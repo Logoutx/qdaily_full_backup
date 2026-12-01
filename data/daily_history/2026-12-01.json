@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-01",
+  "editor_id": "codex-v1",
+  "title": "从城市出行到唱片回归",
+  "picks": [
+    {
+      "id": 33631,
+      "url": "https://www.qdaily.org/articles/33631/",
+      "title": "LYNK & CO是要卖时装？卖手机？还是卖汽车",
+      "publish_date": "2016-10-30",
+      "bucket": "cn-trend",
+      "hotspot": "小米汽车",
+      "source": "60s-weibo"
+    },
+    {
+      "id": 49463,
+      "url": "https://www.qdaily.org/articles/49463/",
+      "title": "上海地铁支持二维码过闸机，体验暂时没什么提升",
+      "publish_date": "2018-01-22",
+      "bucket": "cn-trend",
+      "hotspot": "上海地铁",
+      "source": "60s-weibo"
+    },
+    {
+      "id": 14308,
+      "url": "https://www.qdaily.org/articles/14308/",
+      "title": "黑胶唱片卖得好，大超市又重新把它摆回了货架",
+      "publish_date": "2015-09-02",
+      "bucket": "global-trend",
+      "hotspot": "Best Buy will officially sell physical media in stores again",
+      "source": "hacker-news"
+    },
+    {
+      "id": 21665,
+      "url": "https://www.qdaily.org/articles/21665/",
+      "title": "你料得到吗：票房成功的大片，光盘卖得竟然也不错",
+      "publish_date": "2016-02-02",
+      "bucket": "global-trend",
+      "hotspot": "Best Buy will officially sell physical media in stores again",
+      "source": "hacker-news"
+    },
+    {
+      "id": 58475,
+      "url": "https://www.qdaily.org/articles/58475/",
+      "title": "遗传至今的疾病，为什么能让人类在生存竞赛中占据上风？",
+      "publish_date": "2018-11-21",
+      "bucket": "longform"
+    },
+    {
+      "id": 53790,
+      "url": "https://www.qdaily.org/articles/53790/",
+      "title": "夜店兴衰和混迹于其中的人们 | 这里是五道口，年轻人很多①",
+      "publish_date": "2018-06-05",
+      "bucket": "longform"
+    },
+    {
+      "id": 32876,
+      "url": "https://www.qdaily.org/articles/32876/",
+      "title": "经济学的核心是怎么看人，而不是怎么看钱  | 推荐一些好书",
+      "publish_date": "2016-10-07",
+      "bucket": "longform"
+    },
+    {
+      "id": 57166,
+      "url": "https://www.qdaily.org/articles/57166/",
+      "title": "文学编辑李敬泽：现在的小说家丧失了认识生活和世界的志向 | 访谈录",
+      "publish_date": "2018-10-15",
+      "bucket": "longform"
+    },
+    {
+      "id": 50503,
+      "url": "https://www.qdaily.org/articles/50503/",
+      "title": "“大提琴之父”巴勃罗·卡萨尔斯，有着怎样的一生？",
+      "publish_date": "2018-02-23",
+      "bucket": "longform"
+    },
+    {
+      "id": 42035,
+      "url": "https://www.qdaily.org/articles/42035/",
+      "title": "写这本日本怪谈短篇故事集的人，曾经对三岛由纪夫影响深远",
+      "publish_date": "2017-06-16",
+      "bucket": "longform"
+    },
+    {
+      "id": 54027,
+      "url": "https://www.qdaily.org/articles/54027/",
+      "title": "“警告父母，专辑内容不雅”，音乐里的“脏东西”真的应该为青少年行为负责吗？",
+      "publish_date": "2018-06-07",
+      "bucket": "longform"
+    },
+    {
+      "id": 44913,
+      "url": "https://www.qdaily.org/articles/44913/",
+      "title": "从 1999 年到 2016 年，“红袖添香”如何找到生存之道 ？| 网络文学20年②",
+      "publish_date": "2017-09-07",
+      "bucket": "longform"
+    }
+  ]
+}

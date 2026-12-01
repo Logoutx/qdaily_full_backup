@@ -1,102 +1,98 @@
 {
-  "date": "2026-11-30",
+  "date": "2026-12-01",
   "editor_id": "codex-v1",
-  "title": "从电影市场到微塑料",
+  "title": "从城市出行到唱片回归",
   "picks": [
     {
-      "id": 28443,
-      "url": "https://www.qdaily.org/articles/28443/",
-      "title": "中国电影市场很热，但如何保持增长已经成了一个问题",
-      "publish_date": "2016-06-20",
+      "id": 33631,
+      "url": "https://www.qdaily.org/articles/33631/",
+      "title": "LYNK & CO是要卖时装？卖手机？还是卖汽车",
+      "publish_date": "2016-10-30",
       "bucket": "cn-trend",
-      "hotspot": "汪海林称我国电影市场断崖下跌",
+      "hotspot": "小米汽车",
       "source": "60s-weibo"
     },
     {
-      "id": 44257,
-      "url": "https://www.qdaily.org/articles/44257/",
-      "title": "《查理九世》，这个属于 “10 后”的故事也要被改编成电影了",
-      "publish_date": "2017-08-20",
+      "id": 49463,
+      "url": "https://www.qdaily.org/articles/49463/",
+      "title": "上海地铁支持二维码过闸机，体验暂时没什么提升",
+      "publish_date": "2018-01-22",
       "bucket": "cn-trend",
-      "hotspot": "《查理九世》中有哪些细思恐极的细节？",
-      "source": "60s-zhihu"
-    },
-    {
-      "id": 46472,
-      "url": "https://www.qdaily.org/articles/46472/",
-      "title": "如何能了解一个更真实的斯大林？这套传记作品供你参考",
-      "publish_date": "2017-10-25",
-      "bucket": "cn-trend",
-      "hotspot": "如何评价刚播出的俄剧《斯大林》？",
-      "source": "60s-zhihu"
-    },
-    {
-      "id": 57578,
-      "url": "https://www.qdaily.org/articles/57578/",
-      "title": "除了扫地机器人之外，我们还能开发出更先进的家用机器人吗？",
-      "publish_date": "2018-10-25",
-      "bucket": "cn-trend",
-      "hotspot": "机器人万亿大市场要来了",
+      "hotspot": "上海地铁",
       "source": "60s-weibo"
     },
     {
-      "id": 57558,
-      "url": "https://www.qdaily.org/articles/57558/",
-      "title": "超过 90% 的食盐中含有微塑料，污染最严重的亚洲含量也最高",
-      "publish_date": "2018-10-23",
+      "id": 14308,
+      "url": "https://www.qdaily.org/articles/14308/",
+      "title": "黑胶唱片卖得好，大超市又重新把它摆回了货架",
+      "publish_date": "2015-09-02",
       "bucket": "global-trend",
-      "hotspot": "Microplastics in household dust",
+      "hotspot": "Best Buy will officially sell physical media in stores again",
       "source": "hacker-news"
     },
     {
-      "id": 59363,
-      "url": "https://www.qdaily.org/articles/59363/",
-      "title": "气候变化之外，微塑料正成为北极另一个棘手的问题",
-      "publish_date": "2018-12-17",
+      "id": 21665,
+      "url": "https://www.qdaily.org/articles/21665/",
+      "title": "你料得到吗：票房成功的大片，光盘卖得竟然也不错",
+      "publish_date": "2016-02-02",
       "bucket": "global-trend",
-      "hotspot": "Microplastics in household dust",
+      "hotspot": "Best Buy will officially sell physical media in stores again",
       "source": "hacker-news"
     },
     {
-      "id": 48473,
-      "url": "https://www.qdaily.org/articles/48473/",
-      "title": "为什么统治地球的是我们人类，而不是大猩猩？",
-      "publish_date": "2017-12-21",
+      "id": 58475,
+      "url": "https://www.qdaily.org/articles/58475/",
+      "title": "遗传至今的疾病，为什么能让人类在生存竞赛中占据上风？",
+      "publish_date": "2018-11-21",
       "bucket": "longform"
     },
     {
-      "id": 47406,
-      "url": "https://www.qdaily.org/articles/47406/",
-      "title": "日本著名漆师赤木明登新书，分享了他眼中的美与生活",
-      "publish_date": "2017-11-20",
+      "id": 53790,
+      "url": "https://www.qdaily.org/articles/53790/",
+      "title": "夜店兴衰和混迹于其中的人们 | 这里是五道口，年轻人很多①",
+      "publish_date": "2018-06-05",
       "bucket": "longform"
     },
     {
-      "id": 55897,
-      "url": "https://www.qdaily.org/articles/55897/",
-      "title": "“要我说音乐就是这样！”，一个合辑走过 35 年，见证了音乐和社会文化的什么变化？",
-      "publish_date": "2018-09-04",
+      "id": 32876,
+      "url": "https://www.qdaily.org/articles/32876/",
+      "title": "经济学的核心是怎么看人，而不是怎么看钱  | 推荐一些好书",
+      "publish_date": "2016-10-07",
       "bucket": "longform"
     },
     {
-      "id": 47785,
-      "url": "https://www.qdaily.org/articles/47785/",
-      "title": "从史前时代开始，人类就已经紧密地联系在一起了？",
-      "publish_date": "2017-12-01",
+      "id": 57166,
+      "url": "https://www.qdaily.org/articles/57166/",
+      "title": "文学编辑李敬泽：现在的小说家丧失了认识生活和世界的志向 | 访谈录",
+      "publish_date": "2018-10-15",
       "bucket": "longform"
     },
     {
-      "id": 17986,
-      "url": "https://www.qdaily.org/articles/17986/",
-      "title": "那个做音响的丹麦品牌 Bang & Olufsen 满 90 岁了，它靠的仅仅是颜值吗？| 好奇心商业史",
-      "publish_date": "2015-11-25",
+      "id": 50503,
+      "url": "https://www.qdaily.org/articles/50503/",
+      "title": "“大提琴之父”巴勃罗·卡萨尔斯，有着怎样的一生？",
+      "publish_date": "2018-02-23",
       "bucket": "longform"
     },
     {
-      "id": 48703,
-      "url": "https://www.qdaily.org/articles/48703/",
-      "title": "微波炉 50 年，它的样子一直没什么变化，但食品业和吃饭习惯都因它而改变  | 好奇心商业史",
-      "publish_date": "2018-01-03",
+      "id": 42035,
+      "url": "https://www.qdaily.org/articles/42035/",
+      "title": "写这本日本怪谈短篇故事集的人，曾经对三岛由纪夫影响深远",
+      "publish_date": "2017-06-16",
+      "bucket": "longform"
+    },
+    {
+      "id": 54027,
+      "url": "https://www.qdaily.org/articles/54027/",
+      "title": "“警告父母，专辑内容不雅”，音乐里的“脏东西”真的应该为青少年行为负责吗？",
+      "publish_date": "2018-06-07",
+      "bucket": "longform"
+    },
+    {
+      "id": 44913,
+      "url": "https://www.qdaily.org/articles/44913/",
+      "title": "从 1999 年到 2016 年，“红袖添香”如何找到生存之道 ？| 网络文学20年②",
+      "publish_date": "2017-09-07",
       "bucket": "longform"
     }
   ]
