@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-02",
+  "editor_id": "codex-v1",
+  "title": "从电视故事到园林风景",
+  "picks": [
+    {
+      "id": 42807,
+      "url": "https://www.qdaily.org/articles/42807/",
+      "title": "《流星花园》又要重拍了，16 年后的柴智屏都在想些什么？",
+      "publish_date": "2017-07-09",
+      "bucket": "cn-trend",
+      "hotspot": "柴智屏",
+      "source": "google-trends-TW"
+    },
+    {
+      "id": 47333,
+      "url": "https://www.qdaily.org/articles/47333/",
+      "title": "又一本关于巴菲特的书，作者是他的朋友兼《财富》编辑",
+      "publish_date": "2017-11-17",
+      "bucket": "global-trend",
+      "hotspot": "Warren Buffett has died",
+      "source": "hacker-news"
+    },
+    {
+      "id": 40558,
+      "url": "https://www.qdaily.org/articles/40558/",
+      "title": "各种后悔和不后悔，巴菲特在股东大会上谈了 12 件事",
+      "publish_date": "2017-05-08",
+      "bucket": "global-trend",
+      "hotspot": "Warren Buffett has died",
+      "source": "hacker-news"
+    },
+    {
+      "id": 39849,
+      "url": "https://www.qdaily.org/articles/39849/",
+      "title": "嗨，做衣服的年轻人，你们到底在想些什么？| 上海时装周",
+      "publish_date": "2017-04-17",
+      "bucket": "longform"
+    },
+    {
+      "id": 40030,
+      "url": "https://www.qdaily.org/articles/40030/",
+      "title": "大数据不会激发深刻见解，挖掘小数据才能满足用户需求？",
+      "publish_date": "2017-04-21",
+      "bucket": "longform"
+    },
+    {
+      "id": 63509,
+      "url": "https://www.qdaily.org/articles/63509/",
+      "title": "“为了生存，我们讲述”，她为纪念逝去的女儿写就此书",
+      "publish_date": "2019-05-05",
+      "bucket": "longform"
+    },
+    {
+      "id": 40071,
+      "url": "https://www.qdaily.org/articles/40071/",
+      "title": "一个有机农场，它的生意从“中国最美猪圈”开始｜有机这生意怎么样了①",
+      "publish_date": "2017-04-24",
+      "bucket": "longform"
+    },
+    {
+      "id": 52978,
+      "url": "https://www.qdaily.org/articles/52978/",
+      "title": "地震后，他 42 岁，一无所有，需要“重新开始” | “十年” ③",
+      "publish_date": "2018-05-09",
+      "bucket": "longform"
+    },
+    {
+      "id": 28919,
+      "url": "https://www.qdaily.org/articles/28919/",
+      "title": "在中国，谁为 LGBT 人群带来支持和归属？谁来倾听他们的故事？",
+      "publish_date": "2016-06-30",
+      "bucket": "longform"
+    },
+    {
+      "id": 47244,
+      "url": "https://www.qdaily.org/articles/47244/",
+      "title": "从中国抗日战争到美国总统选举，他记录下了他经历的 20 世纪",
+      "publish_date": "2017-11-17",
+      "bucket": "longform"
+    },
+    {
+      "id": 42929,
+      "url": "https://www.qdaily.org/articles/42929/",
+      "title": "我们问了“六神磊磊” 80 个问题，他说了唐诗、金庸和这个平行的世界",
+      "publish_date": "2017-07-12",
+      "bucket": "longform"
+    },
+    {
+      "id": 59375,
+      "url": "https://www.qdaily.org/articles/59375/",
+      "title": "中国的东南园林美在何处，我们应该如何欣赏和游逛？",
+      "publish_date": "2018-12-17",
+      "bucket": "longform"
+    }
+  ]
+}
