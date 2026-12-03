@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-03",
+  "editor_id": "codex-v1",
+  "title": "从武侠故事到密码历史",
+  "picks": [
+    {
+      "id": 60437,
+      "url": "https://www.qdaily.org/articles/60437/",
+      "title": "三天两次接受国内外媒体采访，华为创始人任正非说了什么？",
+      "publish_date": "2019-01-19",
+      "bucket": "cn-trend",
+      "hotspot": "任正非 华为",
+      "source": "60s-weibo"
+    },
+    {
+      "id": 37395,
+      "url": "https://www.qdaily.org/articles/37395/",
+      "title": "当篮协主席，这是姚明的失败还是中国篮球的失败？",
+      "publish_date": "2017-02-03",
+      "bucket": "cn-trend",
+      "hotspot": "中国篮球协会声明",
+      "source": "60s-weibo"
+    },
+    {
+      "id": 27797,
+      "url": "https://www.qdaily.org/articles/27797/",
+      "title": "「日本語」有个团体，专门琢磨如何把优衣库穿得不像优衣库",
+      "publish_date": "2016-06-05",
+      "bucket": "cn-trend",
+      "hotspot": "刘冲优衣库叠穿被嘲像行李超重",
+      "source": "60s-weibo"
+    },
+    {
+      "id": 35246,
+      "url": "https://www.qdaily.org/articles/35246/",
+      "title": "《三少爷的剑》导演尔冬升：希望这片成功之后，你们就把我的版本忘了",
+      "publish_date": "2016-12-08",
+      "bucket": "cn-trend",
+      "hotspot": "《三少爷的剑》里谢晓峰剑法天下第一，为什么诈死逃世，去做一个人人叫作「无用的阿吉」的人？",
+      "source": "60s-zhihu"
+    },
+    {
+      "id": 51137,
+      "url": "https://www.qdaily.org/articles/51137/",
+      "title": "从古埃及到量子密码，密码术有着什么样的演变和故事？",
+      "publish_date": "2018-03-15",
+      "bucket": "global-trend",
+      "hotspot": "NSA advises immediate transition to post-quantum cryptography",
+      "source": "hacker-news"
+    },
+    {
+      "id": 23129,
+      "url": "https://www.qdaily.org/articles/23129/",
+      "title": "今年计算机界的诺贝尔奖，给了两位密码学先锋",
+      "publish_date": "2016-03-02",
+      "bucket": "global-trend",
+      "hotspot": "NSA advises immediate transition to post-quantum cryptography",
+      "source": "hacker-news"
+    },
+    {
+      "id": 59616,
+      "url": "https://www.qdaily.org/articles/59616/",
+      "title": "一个回沪知青家庭，从铀矿工人到上海老城厢的住户 | 房子和我们的生活⑲",
+      "publish_date": "2018-12-25",
+      "bucket": "longform"
+    },
+    {
+      "id": 62514,
+      "url": "https://www.qdaily.org/articles/62514/",
+      "title": "90 多年前的经典女同性恋小说再版，什么是爱情与权利？",
+      "publish_date": "2019-03-29",
+      "bucket": "longform"
+    },
+    {
+      "id": 53664,
+      "url": "https://www.qdaily.org/articles/53664/",
+      "title": "一个人盖五层楼，第 13 年，建筑师能表达的唯一一件事 | 吉井忍的二次会",
+      "publish_date": "2018-05-31",
+      "bucket": "longform"
+    },
+    {
+      "id": 58050,
+      "url": "https://www.qdaily.org/articles/58050/",
+      "title": "物理学家戴森的书评集，讨论了众多科学家和热门科学议题",
+      "publish_date": "2018-11-06",
+      "bucket": "longform"
+    },
+    {
+      "id": 62609,
+      "url": "https://www.qdaily.org/articles/62609/",
+      "title": "这份百年前对美孚石油的调查报道，推动了美国反垄断法进程",
+      "publish_date": "2019-04-02",
+      "bucket": "longform"
+    },
+    {
+      "id": 30335,
+      "url": "https://www.qdaily.org/articles/30335/",
+      "title": "便利店每周上新的商品从哪里来，我们去体验了一场全家的新品试吃会",
+      "publish_date": "2016-07-31",
+      "bucket": "longform"
+    }
+  ]
+}
