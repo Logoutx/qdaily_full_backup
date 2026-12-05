@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-05",
+  "editor_id": "codex-v1",
+  "title": "从驾驶技术到数学问题",
+  "picks": [
+    {
+      "id": 29012,
+      "url": "https://www.qdaily.org/articles/29012/",
+      "title": "一个特斯拉粉丝死于车祸，这也是首个涉及自动驾驶技术的恶性事故",
+      "publish_date": "2016-07-01",
+      "bucket": "cn-trend",
+      "hotspot": "特斯拉FSD测试首撞",
+      "source": "60s-weibo"
+    },
+    {
+      "id": 50461,
+      "url": "https://www.qdaily.org/articles/50461/",
+      "title": "数学是什么？你可以看看数学家小平邦彦的随笔集",
+      "publish_date": "2018-02-22",
+      "bucket": "cn-trend",
+      "hotspot": "有没有人解释一下数学本质?",
+      "source": "60s-zhihu"
+    },
+    {
+      "id": 50046,
+      "url": "https://www.qdaily.org/articles/50046/",
+      "title": "香港幼儿园和小学因为流感提前放假，这次疫情有多严重？",
+      "publish_date": "2018-02-09",
+      "bucket": "global-trend",
+      "hotspot": "flu cases",
+      "source": "google-trends-GB"
+    },
+    {
+      "id": 58692,
+      "url": "https://www.qdaily.org/articles/58692/",
+      "title": "#Voice：100年前大流感带来的启示，就是别对病毒掉以轻心",
+      "publish_date": "2018-11-27",
+      "bucket": "global-trend",
+      "hotspot": "flu cases",
+      "source": "google-trends-GB"
+    },
+    {
+      "id": 59037,
+      "url": "https://www.qdaily.org/articles/59037/",
+      "title": "重新定义了建筑学的弗兰克·盖里，有着怎样的一生？",
+      "publish_date": "2018-12-06",
+      "bucket": "longform"
+    },
+    {
+      "id": 60456,
+      "url": "https://www.qdaily.org/articles/60456/",
+      "title": "一位希望“为经济启蒙时代提供方法论”的财经作家，在互联网兴起的那几年 | 1999 回忆录③",
+      "publish_date": "2019-01-21",
+      "bucket": "longform"
+    },
+    {
+      "id": 51647,
+      "url": "https://www.qdaily.org/articles/51647/",
+      "title": "杭州西溪几栋别墅，成了 20 多个插画师和漫画人的住处和工作室，这是怎么形成的？",
+      "publish_date": "2018-04-02",
+      "bucket": "longform"
+    },
+    {
+      "id": 53255,
+      "url": "https://www.qdaily.org/articles/53255/",
+      "title": "信息爆炸时代，为什么人却越来越无知？",
+      "publish_date": "2018-05-17",
+      "bucket": "longform"
+    },
+    {
+      "id": 39306,
+      "url": "https://www.qdaily.org/articles/39306/",
+      "title": "没有四季的印尼应该如何设计建筑？我们和一个“神秘”的印尼建筑师聊了聊",
+      "publish_date": "2017-03-30",
+      "bucket": "longform"
+    },
+    {
+      "id": 47240,
+      "url": "https://www.qdaily.org/articles/47240/",
+      "title": "马克思的小女儿，和她所处维多利亚时期的英国社会",
+      "publish_date": "2017-11-15",
+      "bucket": "longform"
+    },
+    {
+      "id": 59127,
+      "url": "https://www.qdaily.org/articles/59127/",
+      "title": "幼儿园老师遇到了同性恋身份的尴尬问题，并为此打了一场官司｜2018 故事⑦",
+      "publish_date": "2018-12-10",
+      "bucket": "longform"
+    },
+    {
+      "id": 35216,
+      "url": "https://www.qdaily.org/articles/35216/",
+      "title": "美国最大创业公司丑闻是怎么曝出来的？",
+      "publish_date": "2016-12-10",
+      "bucket": "longform"
+    }
+  ]
+}
