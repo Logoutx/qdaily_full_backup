@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-09",
+  "editor_id": "codex-v1",
+  "title": "从疫苗到城市与艺术",
+  "picks": [
+    {
+      "id": 58120,
+      "url": "https://www.qdaily.org/articles/58120/",
+      "title": "流感季来临但疫苗供不应求，中国今年流感疫苗供应量只有去年一半 | 好奇心小数据",
+      "publish_date": "2018-11-08",
+      "bucket": "cn-trend",
+      "hotspot": "儿童 流感疫苗",
+      "source": "60s-weibo"
+    },
+    {
+      "id": 45089,
+      "url": "https://www.qdaily.org/articles/45089/",
+      "title": "阿里音乐与腾讯音乐互换百万曲库，网易云音乐处境生危",
+      "publish_date": "2017-09-12",
+      "bucket": "cn-trend",
+      "hotspot": "音乐平台疯狂收费的代价",
+      "source": "60s-weibo"
+    },
+    {
+      "id": 1605,
+      "url": "https://www.qdaily.org/articles/1605/",
+      "title": "没有人再研发抗生素了，未来得病怎么办？",
+      "publish_date": "2014-07-25",
+      "bucket": "global-trend",
+      "hotspot": "Why did big pharmaceutical companies abandon antibiotics?",
+      "source": "hacker-news"
+    },
+    {
+      "id": 63929,
+      "url": "https://www.qdaily.org/articles/63929/",
+      "title": "抗生素耐药性问题每年导致 70 万人死亡，但临床应用短期内仍不可替代 | 好奇心小数据",
+      "publish_date": "2019-05-21",
+      "bucket": "global-trend",
+      "hotspot": "Why did big pharmaceutical companies abandon antibiotics?",
+      "source": "hacker-news"
+    },
+    {
+      "id": 61863,
+      "url": "https://www.qdaily.org/articles/61863/",
+      "title": "辛迪·舍曼：毕生作品的主角只有一个人，但却向观众展示了所有人 | 这个人有好奇心",
+      "publish_date": "2019-03-12",
+      "bucket": "longform"
+    },
+    {
+      "id": 45551,
+      "url": "https://www.qdaily.org/articles/45551/",
+      "title": "油田子弟侯丽，生于 1973 年 | 房子和我们的生活⑥",
+      "publish_date": "2017-09-26",
+      "bucket": "longform"
+    },
+    {
+      "id": 30987,
+      "url": "https://www.qdaily.org/articles/30987/",
+      "title": "几个外国的年轻人在中国办了一所汉语学校，这如何成了一件冒险的事？",
+      "publish_date": "2016-08-15",
+      "bucket": "longform"
+    },
+    {
+      "id": 56827,
+      "url": "https://www.qdaily.org/articles/56827/",
+      "title": "自行车之城哥本哈根：与其说提供了一个模版，不如说提出了一些问题",
+      "publish_date": "2018-09-28",
+      "bucket": "longform"
+    },
+    {
+      "id": 38078,
+      "url": "https://www.qdaily.org/articles/38078/",
+      "title": "从科考服到街头和秀场，加拿大鹅是怎样借助好莱坞的影响力变成爆款的？",
+      "publish_date": "2017-02-23",
+      "bucket": "longform"
+    },
+    {
+      "id": 32001,
+      "url": "https://www.qdaily.org/articles/32001/",
+      "title": "对一家没有高估值的欧洲创业公司，成败意味着什么？| 也许欧洲有答案⑦",
+      "publish_date": "2016-09-09",
+      "bucket": "longform"
+    },
+    {
+      "id": 48367,
+      "url": "https://www.qdaily.org/articles/48367/",
+      "title": "季风书园在济南开了一家新店，说“向所有崇尚人文与科学的人致敬”｜二零一七故事⑮",
+      "publish_date": "2017-12-18",
+      "bucket": "longform"
+    },
+    {
+      "id": 346,
+      "url": "https://www.qdaily.org/articles/346/",
+      "title": "米兰家具展能看到什么，以及如何在一个高大上的 Party 中找到自己的空间",
+      "publish_date": "2014-05-13",
+      "bucket": "longform"
+    }
+  ]
+}

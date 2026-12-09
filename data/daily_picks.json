@@ -1,98 +1,98 @@
 {
-  "date": "2026-12-08",
+  "date": "2026-12-09",
   "editor_id": "codex-v1",
-  "title": "从身份安全到设计生活",
+  "title": "从疫苗到城市与艺术",
   "picks": [
     {
-      "id": 32165,
-      "url": "https://www.qdaily.org/articles/32165/",
-      "title": "跑马拉松的人平均为它花 4594 元，他们都花在哪了？",
-      "publish_date": "2016-09-15",
+      "id": 58120,
+      "url": "https://www.qdaily.org/articles/58120/",
+      "title": "流感季来临但疫苗供不应求，中国今年流感疫苗供应量只有去年一半 | 好奇心小数据",
+      "publish_date": "2018-11-08",
       "bucket": "cn-trend",
-      "hotspot": "馬拉松",
-      "source": "google-trends-HK"
-    },
-    {
-      "id": 27797,
-      "url": "https://www.qdaily.org/articles/27797/",
-      "title": "「日本語」有个团体，专门琢磨如何把优衣库穿得不像优衣库",
-      "publish_date": "2016-06-05",
-      "bucket": "cn-trend",
-      "hotspot": "优衣库将检查VOGUE试穿商品",
+      "hotspot": "儿童 流感疫苗",
       "source": "60s-weibo"
     },
     {
-      "id": 2870,
-      "url": "https://www.qdaily.org/articles/2870/",
-      "title": "为了安全，韩国全国都要换身份证",
-      "publish_date": "2014-10-16",
+      "id": 45089,
+      "url": "https://www.qdaily.org/articles/45089/",
+      "title": "阿里音乐与腾讯音乐互换百万曲库，网易云音乐处境生危",
+      "publish_date": "2017-09-12",
+      "bucket": "cn-trend",
+      "hotspot": "音乐平台疯狂收费的代价",
+      "source": "60s-weibo"
+    },
+    {
+      "id": 1605,
+      "url": "https://www.qdaily.org/articles/1605/",
+      "title": "没有人再研发抗生素了，未来得病怎么办？",
+      "publish_date": "2014-07-25",
       "bucket": "global-trend",
-      "hotspot": "Lawmakers Probe Data Security at ID Verification Firms",
+      "hotspot": "Why did big pharmaceutical companies abandon antibiotics?",
       "source": "hacker-news"
     },
     {
-      "id": 51586,
-      "url": "https://www.qdaily.org/articles/51586/",
-      "title": "印度本想用生物识别身份证项目终结福利腐败，但并不如意",
-      "publish_date": "2018-03-29",
+      "id": 63929,
+      "url": "https://www.qdaily.org/articles/63929/",
+      "title": "抗生素耐药性问题每年导致 70 万人死亡，但临床应用短期内仍不可替代 | 好奇心小数据",
+      "publish_date": "2019-05-21",
       "bucket": "global-trend",
-      "hotspot": "Lawmakers Probe Data Security at ID Verification Firms",
+      "hotspot": "Why did big pharmaceutical companies abandon antibiotics?",
       "source": "hacker-news"
     },
     {
-      "id": 53515,
-      "url": "https://www.qdaily.org/articles/53515/",
-      "title": "大部分人都知道的香草是个什么东西，以及它为什么比白银还贵了",
-      "publish_date": "2018-05-23",
+      "id": 61863,
+      "url": "https://www.qdaily.org/articles/61863/",
+      "title": "辛迪·舍曼：毕生作品的主角只有一个人，但却向观众展示了所有人 | 这个人有好奇心",
+      "publish_date": "2019-03-12",
       "bucket": "longform"
     },
     {
-      "id": 37376,
-      "url": "https://www.qdaily.org/articles/37376/",
-      "title": "如今的弊端未来要由年轻人解决，我们做了什么样的准备 | 这个社会，对年轻人太好了吗？③",
-      "publish_date": "2017-02-01",
+      "id": 45551,
+      "url": "https://www.qdaily.org/articles/45551/",
+      "title": "油田子弟侯丽，生于 1973 年 | 房子和我们的生活⑥",
+      "publish_date": "2017-09-26",
       "bucket": "longform"
     },
     {
-      "id": 13619,
-      "url": "https://www.qdaily.org/articles/13619/",
-      "title": "这家美国公司带着华尔街的钱，到电影市场玩了几乎所有的时髦概念，然后破产了",
-      "publish_date": "2015-08-17",
+      "id": 30987,
+      "url": "https://www.qdaily.org/articles/30987/",
+      "title": "几个外国的年轻人在中国办了一所汉语学校，这如何成了一件冒险的事？",
+      "publish_date": "2016-08-15",
       "bucket": "longform"
     },
     {
-      "id": 27971,
-      "url": "https://www.qdaily.org/articles/27971/",
-      "title": "她开出了几家叫“失物招领”的家具店，现在互联网来了 | 创始人说",
-      "publish_date": "2016-06-09",
+      "id": 56827,
+      "url": "https://www.qdaily.org/articles/56827/",
+      "title": "自行车之城哥本哈根：与其说提供了一个模版，不如说提出了一些问题",
+      "publish_date": "2018-09-28",
       "bucket": "longform"
     },
     {
-      "id": 33906,
-      "url": "https://www.qdaily.org/articles/33906/",
-      "title": "两个中国年轻人在柏林开了间工作室，他们说真诚的设计才是好设计",
-      "publish_date": "2016-10-31",
+      "id": 38078,
+      "url": "https://www.qdaily.org/articles/38078/",
+      "title": "从科考服到街头和秀场，加拿大鹅是怎样借助好莱坞的影响力变成爆款的？",
+      "publish_date": "2017-02-23",
       "bucket": "longform"
     },
     {
-      "id": 36962,
-      "url": "https://www.qdaily.org/articles/36962/",
-      "title": "一个很地方很地方的口味，如何漂洋过海，并成为一种流行？| 市场发明家",
-      "publish_date": "2017-01-18",
+      "id": 32001,
+      "url": "https://www.qdaily.org/articles/32001/",
+      "title": "对一家没有高估值的欧洲创业公司，成败意味着什么？| 也许欧洲有答案⑦",
+      "publish_date": "2016-09-09",
       "bucket": "longform"
     },
     {
-      "id": 53745,
-      "url": "https://www.qdaily.org/articles/53745/",
-      "title": "“智慧校园”就这么开始了，它是个生意，还是个问题？",
-      "publish_date": "2018-05-30",
+      "id": 48367,
+      "url": "https://www.qdaily.org/articles/48367/",
+      "title": "季风书园在济南开了一家新店，说“向所有崇尚人文与科学的人致敬”｜二零一七故事⑮",
+      "publish_date": "2017-12-18",
       "bucket": "longform"
     },
     {
-      "id": 5331,
-      "url": "https://www.qdaily.org/articles/5331/",
-      "title": "3 年时间，从明星到笑话，Google Glass 的短暂一生",
-      "publish_date": "2015-01-20",
+      "id": 346,
+      "url": "https://www.qdaily.org/articles/346/",
+      "title": "米兰家具展能看到什么，以及如何在一个高大上的 Party 中找到自己的空间",
+      "publish_date": "2014-05-13",
       "bucket": "longform"
     }
   ]
