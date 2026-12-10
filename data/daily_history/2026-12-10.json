@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-10",
+  "editor_id": "codex-v1",
+  "title": "从数据中心到城市生活",
+  "picks": [
+    {
+      "id": 58661,
+      "url": "https://www.qdaily.org/articles/58661/",
+      "title": "导演饶晓志，“我跟电影名字一样，我也是无名之辈” | 100 个有想法的人",
+      "publish_date": "2018-11-26",
+      "bucket": "cn-trend",
+      "hotspot": "无名之辈意义非凡定档",
+      "source": "60s-weibo"
+    },
+    {
+      "id": 34381,
+      "url": "https://www.qdaily.org/articles/34381/",
+      "title": "英伟达收入大涨，最出彩的却不是游戏显卡",
+      "publish_date": "2016-11-12",
+      "bucket": "cn-trend",
+      "hotspot": "英伟达补交季度报告",
+      "source": "60s-weibo"
+    },
+    {
+      "id": 54107,
+      "url": "https://www.qdaily.org/articles/54107/",
+      "title": "为了让你用搜索、刷社交网络，全球服务器用的能源比整个英国还要多 | 好奇心小数据",
+      "publish_date": "2018-06-08",
+      "bucket": "global-trend",
+      "hotspot": "How much water and electricity does AI use?",
+      "source": "hacker-news"
+    },
+    {
+      "id": 21708,
+      "url": "https://www.qdaily.org/articles/21708/",
+      "title": "微软的水下数据中心究竟是怎样一回事？",
+      "publish_date": "2016-02-02",
+      "bucket": "global-trend",
+      "hotspot": "How much water and electricity does AI use?",
+      "source": "hacker-news"
+    },
+    {
+      "id": 59127,
+      "url": "https://www.qdaily.org/articles/59127/",
+      "title": "幼儿园老师遇到了同性恋身份的尴尬问题，并为此打了一场官司｜2018 故事⑦",
+      "publish_date": "2018-12-10",
+      "bucket": "longform"
+    },
+    {
+      "id": 62596,
+      "url": "https://www.qdaily.org/articles/62596/",
+      "title": "斯蒂文·霍尔，一位理想主义建筑师在中国大项目里找到春天",
+      "publish_date": "2019-04-03",
+      "bucket": "longform"
+    },
+    {
+      "id": 41411,
+      "url": "https://www.qdaily.org/articles/41411/",
+      "title": "是什么样的工作方法，让这个设计工作室想到把纺织品用在音箱上？",
+      "publish_date": "2017-05-31",
+      "bucket": "longform"
+    },
+    {
+      "id": 12866,
+      "url": "https://www.qdaily.org/articles/12866/",
+      "title": "一年之内在百老汇捧红了两部新剧，这个制片人是怎么做到的？",
+      "publish_date": "2015-08-13",
+      "bucket": "longform"
+    },
+    {
+      "id": 54386,
+      "url": "https://www.qdaily.org/articles/54386/",
+      "title": "环境与卫生的老话题，拾荒者如何撑起再生资源产业链？",
+      "publish_date": "2018-06-19",
+      "bucket": "longform"
+    },
+    {
+      "id": 34739,
+      "url": "https://www.qdaily.org/articles/34739/",
+      "title": "年轻人喜欢上买日历，出版社可不愿错过这门好生意，毕竟主业卖书不好做了",
+      "publish_date": "2016-11-22",
+      "bucket": "longform"
+    },
+    {
+      "id": 34669,
+      "url": "https://www.qdaily.org/articles/34669/",
+      "title": "一直被视为酒店业威胁的 Airbnb，它的野心可不止于此",
+      "publish_date": "2016-11-21",
+      "bucket": "longform"
+    },
+    {
+      "id": 22809,
+      "url": "https://www.qdaily.org/articles/22809/",
+      "title": "争先恐后甚至“组团”去时报广场登广告的中国公司，到底图什么？",
+      "publish_date": "2016-02-25",
+      "bucket": "longform"
+    }
+  ]
+}
