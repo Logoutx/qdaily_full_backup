@@ -1,0 +1,101 @@
+{
+  "date": "2026-12-11",
+  "editor_id": "codex-v1",
+  "title": "从机器人到城市与设计",
+  "picks": [
+    {
+      "id": 60470,
+      "url": "https://www.qdaily.org/articles/60470/",
+      "title": "为什么有人会伤害机器人？也许这是“弗兰肯斯坦综合症”",
+      "publish_date": "2019-01-22",
+      "bucket": "cn-trend",
+      "hotspot": "甲亢哥为了踹倒机器人累惨了",
+      "source": "60s-weibo"
+    },
+    {
+      "id": 48073,
+      "url": "https://www.qdaily.org/articles/48073/",
+      "title": "TGA 公布各项游戏大奖，年度游戏最终颁给了《塞尔达》",
+      "publish_date": "2017-12-08",
+      "bucket": "cn-trend",
+      "hotspot": "影之刃零获TGA最佳动作游戏",
+      "source": "60s-weibo"
+    },
+    {
+      "id": 46733,
+      "url": "https://www.qdaily.org/articles/46733/",
+      "title": "特朗普将提名的下一任美联储主席，他是谁？",
+      "publish_date": "2017-11-01",
+      "bucket": "cn-trend",
+      "hotspot": "特朗普炮轰美联储致美股暴跌",
+      "source": "60s-weibo"
+    },
+    {
+      "id": 46620,
+      "url": "https://www.qdaily.org/articles/46620/",
+      "title": "新一代上网本要来了，都不用英特尔的处理器",
+      "publish_date": "2017-10-30",
+      "bucket": "global-trend",
+      "hotspot": "Bring back netbooks please",
+      "source": "hacker-news"
+    },
+    {
+      "id": 13924,
+      "url": "https://www.qdaily.org/articles/13924/",
+      "title": "平板电脑的压力又多了一个——Chromebook",
+      "publish_date": "2015-08-24",
+      "bucket": "global-trend",
+      "hotspot": "Bring back netbooks please",
+      "source": "hacker-news"
+    },
+    {
+      "id": 43016,
+      "url": "https://www.qdaily.org/articles/43016/",
+      "title": "一个美国人想把中国文学推介到英语世界，他做了唯一一个相关网站 | 100 个有想法的人",
+      "publish_date": "2017-07-16",
+      "bucket": "longform"
+    },
+    {
+      "id": 55275,
+      "url": "https://www.qdaily.org/articles/55275/",
+      "title": "全新加坡的垃圾最后都去了这个岛，但它看上去并不像个垃圾场",
+      "publish_date": "2018-07-23",
+      "bucket": "longform"
+    },
+    {
+      "id": 28062,
+      "url": "https://www.qdaily.org/articles/28062/",
+      "title": "以往靠大众设计起步的宜家希望变得更有个性，这会是个悖论吗？",
+      "publish_date": "2016-06-12",
+      "bucket": "longform"
+    },
+    {
+      "id": 42898,
+      "url": "https://www.qdaily.org/articles/42898/",
+      "title": "如何让建筑与环境融为一体？看过上海自然历史博物馆，你或许想知道他的想法",
+      "publish_date": "2017-07-11",
+      "bucket": "longform"
+    },
+    {
+      "id": 38349,
+      "url": "https://www.qdaily.org/articles/38349/",
+      "title": "经验没学到，厚黑一大堆，话说，年轻人职场的真实困扰到底是什么？ | 好奇心研究所",
+      "publish_date": "2017-03-10",
+      "bucket": "longform"
+    },
+    {
+      "id": 45351,
+      "url": "https://www.qdaily.org/articles/45351/",
+      "title": "如果“做一场好展览和做一本好杂志没什么两样”，这家公司能给我们什么借鉴？",
+      "publish_date": "2017-09-30",
+      "bucket": "longform"
+    },
+    {
+      "id": 32073,
+      "url": "https://www.qdaily.org/articles/32073/",
+      "title": "打网球厉害的人有好几个，为什么品牌会特别青睐费德勒？",
+      "publish_date": "2016-09-12",
+      "bucket": "longform"
+    }
+  ]
+}

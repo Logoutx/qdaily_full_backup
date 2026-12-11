@@ -1,98 +1,100 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "editor_id": "codex-v1",
-  "title": "从数据中心到城市生活",
+  "title": "从机器人到城市与设计",
   "picks": [
     {
-      "id": 58661,
-      "url": "https://www.qdaily.org/articles/58661/",
-      "title": "导演饶晓志，“我跟电影名字一样，我也是无名之辈” | 100 个有想法的人",
-      "publish_date": "2018-11-26",
+      "id": 60470,
+      "url": "https://www.qdaily.org/articles/60470/",
+      "title": "为什么有人会伤害机器人？也许这是“弗兰肯斯坦综合症”",
+      "publish_date": "2019-01-22",
       "bucket": "cn-trend",
-      "hotspot": "无名之辈意义非凡定档",
+      "hotspot": "甲亢哥为了踹倒机器人累惨了",
       "source": "60s-weibo"
     },
     {
-      "id": 34381,
-      "url": "https://www.qdaily.org/articles/34381/",
-      "title": "英伟达收入大涨，最出彩的却不是游戏显卡",
-      "publish_date": "2016-11-12",
+      "id": 48073,
+      "url": "https://www.qdaily.org/articles/48073/",
+      "title": "TGA 公布各项游戏大奖，年度游戏最终颁给了《塞尔达》",
+      "publish_date": "2017-12-08",
       "bucket": "cn-trend",
-      "hotspot": "英伟达补交季度报告",
+      "hotspot": "影之刃零获TGA最佳动作游戏",
       "source": "60s-weibo"
     },
     {
-      "id": 54107,
-      "url": "https://www.qdaily.org/articles/54107/",
-      "title": "为了让你用搜索、刷社交网络，全球服务器用的能源比整个英国还要多 | 好奇心小数据",
-      "publish_date": "2018-06-08",
+      "id": 46733,
+      "url": "https://www.qdaily.org/articles/46733/",
+      "title": "特朗普将提名的下一任美联储主席，他是谁？",
+      "publish_date": "2017-11-01",
+      "bucket": "cn-trend",
+      "hotspot": "特朗普炮轰美联储致美股暴跌",
+      "source": "60s-weibo"
+    },
+    {
+      "id": 46620,
+      "url": "https://www.qdaily.org/articles/46620/",
+      "title": "新一代上网本要来了，都不用英特尔的处理器",
+      "publish_date": "2017-10-30",
       "bucket": "global-trend",
-      "hotspot": "How much water and electricity does AI use?",
+      "hotspot": "Bring back netbooks please",
       "source": "hacker-news"
     },
     {
-      "id": 21708,
-      "url": "https://www.qdaily.org/articles/21708/",
-      "title": "微软的水下数据中心究竟是怎样一回事？",
-      "publish_date": "2016-02-02",
+      "id": 13924,
+      "url": "https://www.qdaily.org/articles/13924/",
+      "title": "平板电脑的压力又多了一个——Chromebook",
+      "publish_date": "2015-08-24",
       "bucket": "global-trend",
-      "hotspot": "How much water and electricity does AI use?",
+      "hotspot": "Bring back netbooks please",
       "source": "hacker-news"
     },
     {
-      "id": 59127,
-      "url": "https://www.qdaily.org/articles/59127/",
-      "title": "幼儿园老师遇到了同性恋身份的尴尬问题，并为此打了一场官司｜2018 故事⑦",
-      "publish_date": "2018-12-10",
+      "id": 43016,
+      "url": "https://www.qdaily.org/articles/43016/",
+      "title": "一个美国人想把中国文学推介到英语世界，他做了唯一一个相关网站 | 100 个有想法的人",
+      "publish_date": "2017-07-16",
       "bucket": "longform"
     },
     {
-      "id": 62596,
-      "url": "https://www.qdaily.org/articles/62596/",
-      "title": "斯蒂文·霍尔，一位理想主义建筑师在中国大项目里找到春天",
-      "publish_date": "2019-04-03",
+      "id": 55275,
+      "url": "https://www.qdaily.org/articles/55275/",
+      "title": "全新加坡的垃圾最后都去了这个岛，但它看上去并不像个垃圾场",
+      "publish_date": "2018-07-23",
       "bucket": "longform"
     },
     {
-      "id": 41411,
-      "url": "https://www.qdaily.org/articles/41411/",
-      "title": "是什么样的工作方法，让这个设计工作室想到把纺织品用在音箱上？",
-      "publish_date": "2017-05-31",
+      "id": 28062,
+      "url": "https://www.qdaily.org/articles/28062/",
+      "title": "以往靠大众设计起步的宜家希望变得更有个性，这会是个悖论吗？",
+      "publish_date": "2016-06-12",
       "bucket": "longform"
     },
     {
-      "id": 12866,
-      "url": "https://www.qdaily.org/articles/12866/",
-      "title": "一年之内在百老汇捧红了两部新剧，这个制片人是怎么做到的？",
-      "publish_date": "2015-08-13",
+      "id": 42898,
+      "url": "https://www.qdaily.org/articles/42898/",
+      "title": "如何让建筑与环境融为一体？看过上海自然历史博物馆，你或许想知道他的想法",
+      "publish_date": "2017-07-11",
       "bucket": "longform"
     },
     {
-      "id": 54386,
-      "url": "https://www.qdaily.org/articles/54386/",
-      "title": "环境与卫生的老话题，拾荒者如何撑起再生资源产业链？",
-      "publish_date": "2018-06-19",
+      "id": 38349,
+      "url": "https://www.qdaily.org/articles/38349/",
+      "title": "经验没学到，厚黑一大堆，话说，年轻人职场的真实困扰到底是什么？ | 好奇心研究所",
+      "publish_date": "2017-03-10",
       "bucket": "longform"
     },
     {
-      "id": 34739,
-      "url": "https://www.qdaily.org/articles/34739/",
-      "title": "年轻人喜欢上买日历，出版社可不愿错过这门好生意，毕竟主业卖书不好做了",
-      "publish_date": "2016-11-22",
+      "id": 45351,
+      "url": "https://www.qdaily.org/articles/45351/",
+      "title": "如果“做一场好展览和做一本好杂志没什么两样”，这家公司能给我们什么借鉴？",
+      "publish_date": "2017-09-30",
       "bucket": "longform"
     },
     {
-      "id": 34669,
-      "url": "https://www.qdaily.org/articles/34669/",
-      "title": "一直被视为酒店业威胁的 Airbnb，它的野心可不止于此",
-      "publish_date": "2016-11-21",
-      "bucket": "longform"
-    },
-    {
-      "id": 22809,
-      "url": "https://www.qdaily.org/articles/22809/",
-      "title": "争先恐后甚至“组团”去时报广场登广告的中国公司，到底图什么？",
-      "publish_date": "2016-02-25",
+      "id": 32073,
+      "url": "https://www.qdaily.org/articles/32073/",
+      "title": "打网球厉害的人有好几个，为什么品牌会特别青睐费德勒？",
+      "publish_date": "2016-09-12",
       "bucket": "longform"
     }
   ]
