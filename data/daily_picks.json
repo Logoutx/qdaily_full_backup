@@ -1,100 +1,96 @@
 {
-  "date": "2026-12-11",
+  "date": "2026-12-12",
   "editor_id": "codex-v1",
-  "title": "从机器人到城市与设计",
+  "title": "从科学研究到城市生活",
   "picks": [
     {
-      "id": 60470,
-      "url": "https://www.qdaily.org/articles/60470/",
-      "title": "为什么有人会伤害机器人？也许这是“弗兰肯斯坦综合症”",
-      "publish_date": "2019-01-22",
+      "id": 53897,
+      "url": "https://www.qdaily.org/articles/53897/",
+      "title": "研究说气温越高、成绩越差：结论显而易见的研究，我们为什么要关心，又该关心什么？",
+      "publish_date": "2018-06-06",
       "bucket": "cn-trend",
-      "hotspot": "甲亢哥为了踹倒机器人累惨了",
-      "source": "60s-weibo"
+      "hotspot": "发不了Science，Nature，PNAS等国际知名期刊，为什么要搞科学研究？",
+      "source": "60s-zhihu"
     },
     {
-      "id": 48073,
-      "url": "https://www.qdaily.org/articles/48073/",
-      "title": "TGA 公布各项游戏大奖，年度游戏最终颁给了《塞尔达》",
-      "publish_date": "2017-12-08",
-      "bucket": "cn-trend",
-      "hotspot": "影之刃零获TGA最佳动作游戏",
-      "source": "60s-weibo"
-    },
-    {
-      "id": 46733,
-      "url": "https://www.qdaily.org/articles/46733/",
-      "title": "特朗普将提名的下一任美联储主席，他是谁？",
-      "publish_date": "2017-11-01",
-      "bucket": "cn-trend",
-      "hotspot": "特朗普炮轰美联储致美股暴跌",
-      "source": "60s-weibo"
-    },
-    {
-      "id": 46620,
-      "url": "https://www.qdaily.org/articles/46620/",
-      "title": "新一代上网本要来了，都不用英特尔的处理器",
-      "publish_date": "2017-10-30",
+      "id": 57614,
+      "url": "https://www.qdaily.org/articles/57614/",
+      "title": "“撤稿观察”博客曝光后，清华大学公布对涉事学者的处理结果",
+      "publish_date": "2018-10-24",
       "bucket": "global-trend",
-      "hotspot": "Bring back netbooks please",
+      "hotspot": "Detecting unreported random number generation in scientific papers",
       "source": "hacker-news"
     },
     {
-      "id": 13924,
-      "url": "https://www.qdaily.org/articles/13924/",
-      "title": "平板电脑的压力又多了一个——Chromebook",
-      "publish_date": "2015-08-24",
+      "id": 57129,
+      "url": "https://www.qdaily.org/articles/57129/",
+      "title": "三位学者炮制了 20 多篇假论文，为了指出人文研究里存在的问题",
+      "publish_date": "2018-10-10",
       "bucket": "global-trend",
-      "hotspot": "Bring back netbooks please",
+      "hotspot": "Detecting unreported random number generation in scientific papers",
       "source": "hacker-news"
     },
     {
-      "id": 43016,
-      "url": "https://www.qdaily.org/articles/43016/",
-      "title": "一个美国人想把中国文学推介到英语世界，他做了唯一一个相关网站 | 100 个有想法的人",
-      "publish_date": "2017-07-16",
+      "id": 57228,
+      "url": "https://www.qdaily.org/articles/57228/",
+      "title": "“戴上耳机，听着指令游览一座城市”，一场特殊的演出就此开始",
+      "publish_date": "2018-10-13",
       "bucket": "longform"
     },
     {
-      "id": 55275,
-      "url": "https://www.qdaily.org/articles/55275/",
-      "title": "全新加坡的垃圾最后都去了这个岛，但它看上去并不像个垃圾场",
+      "id": 9260,
+      "url": "https://www.qdaily.org/articles/9260/",
+      "title": "表情的时代来了 :D 你需要翻译吗？",
+      "publish_date": "2015-05-07",
+      "bucket": "longform"
+    },
+    {
+      "id": 33977,
+      "url": "https://www.qdaily.org/articles/33977/",
+      "title": "如今中国动画有钱了，已经不满足于做日本人的学生了",
+      "publish_date": "2016-11-01",
+      "bucket": "longform"
+    },
+    {
+      "id": 51077,
+      "url": "https://www.qdaily.org/articles/51077/",
+      "title": "当当这 19 年，一个与资本和泡沫搏斗的故事 | 好奇心商业史",
+      "publish_date": "2018-03-14",
+      "bucket": "longform"
+    },
+    {
+      "id": 55499,
+      "url": "https://www.qdaily.org/articles/55499/",
+      "title": "花了8年时间把计算机“训练”成了设计师，那设计师本人是什么角色？｜100个有想法的人",
       "publish_date": "2018-07-23",
       "bucket": "longform"
     },
     {
-      "id": 28062,
-      "url": "https://www.qdaily.org/articles/28062/",
-      "title": "以往靠大众设计起步的宜家希望变得更有个性，这会是个悖论吗？",
-      "publish_date": "2016-06-12",
+      "id": 48638,
+      "url": "https://www.qdaily.org/articles/48638/",
+      "title": "1965 年出生在香港的吴君如，说往事都像是伤痛 | 房子和我们的生活⑫",
+      "publish_date": "2017-12-27",
       "bucket": "longform"
     },
     {
-      "id": 42898,
-      "url": "https://www.qdaily.org/articles/42898/",
-      "title": "如何让建筑与环境融为一体？看过上海自然历史博物馆，你或许想知道他的想法",
-      "publish_date": "2017-07-11",
+      "id": 39352,
+      "url": "https://www.qdaily.org/articles/39352/",
+      "title": "可能是时候改变对蓝领的刻板印象了，顺丰快递员正在给我们这样一个启示",
+      "publish_date": "2017-03-31",
       "bucket": "longform"
     },
     {
-      "id": 38349,
-      "url": "https://www.qdaily.org/articles/38349/",
-      "title": "经验没学到，厚黑一大堆，话说，年轻人职场的真实困扰到底是什么？ | 好奇心研究所",
-      "publish_date": "2017-03-10",
+      "id": 14835,
+      "url": "https://www.qdaily.org/articles/14835/",
+      "title": "从部落文化、好莱坞明星到街头日常，大师记录的光影都在这里",
+      "publish_date": "2015-09-13",
       "bucket": "longform"
     },
     {
-      "id": 45351,
-      "url": "https://www.qdaily.org/articles/45351/",
-      "title": "如果“做一场好展览和做一本好杂志没什么两样”，这家公司能给我们什么借鉴？",
-      "publish_date": "2017-09-30",
-      "bucket": "longform"
-    },
-    {
-      "id": 32073,
-      "url": "https://www.qdaily.org/articles/32073/",
-      "title": "打网球厉害的人有好几个，为什么品牌会特别青睐费德勒？",
-      "publish_date": "2016-09-12",
+      "id": 44279,
+      "url": "https://www.qdaily.org/articles/44279/",
+      "title": "门店之外的渠道扩张已经说了两年多，为什么宜家在这件事上还是那么慢？",
+      "publish_date": "2017-08-21",
       "bucket": "longform"
     }
   ]
