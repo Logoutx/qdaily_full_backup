@@ -1,96 +1,96 @@
 {
-  "date": "2026-12-12",
+  "date": "2026-12-13",
   "editor_id": "codex-v1",
-  "title": "从科学研究到城市生活",
+  "title": "从历史记忆到技术变迁",
   "picks": [
     {
-      "id": 53897,
-      "url": "https://www.qdaily.org/articles/53897/",
-      "title": "研究说气温越高、成绩越差：结论显而易见的研究，我们为什么要关心，又该关心什么？",
-      "publish_date": "2018-06-06",
+      "id": 49599,
+      "url": "https://www.qdaily.org/articles/49599/",
+      "title": "当代中国人对南京大屠杀的记忆，是如何被建构的？",
+      "publish_date": "2018-01-26",
       "bucket": "cn-trend",
-      "hotspot": "发不了Science，Nature，PNAS等国际知名期刊，为什么要搞科学研究？",
-      "source": "60s-zhihu"
+      "hotspot": "南京大屠杀",
+      "source": "60s-weibo"
     },
     {
-      "id": 57614,
-      "url": "https://www.qdaily.org/articles/57614/",
-      "title": "“撤稿观察”博客曝光后，清华大学公布对涉事学者的处理结果",
-      "publish_date": "2018-10-24",
+      "id": 4718,
+      "url": "https://www.qdaily.org/articles/4718/",
+      "title": "希捷说 6 年后全世界的硬盘可能就不够用了",
+      "publish_date": "2014-12-26",
       "bucket": "global-trend",
-      "hotspot": "Detecting unreported random number generation in scientific papers",
+      "hotspot": "Seagate has sold out all of next years HDD supply, raising prices to test demand",
       "source": "hacker-news"
     },
     {
-      "id": 57129,
-      "url": "https://www.qdaily.org/articles/57129/",
-      "title": "三位学者炮制了 20 多篇假论文，为了指出人文研究里存在的问题",
-      "publish_date": "2018-10-10",
+      "id": 5067,
+      "url": "https://www.qdaily.org/articles/5067/",
+      "title": "希捷的 35 年，看你身边计算设备的变迁",
+      "publish_date": "2015-01-19",
       "bucket": "global-trend",
-      "hotspot": "Detecting unreported random number generation in scientific papers",
+      "hotspot": "Seagate has sold out all of next years HDD supply, raising prices to test demand",
       "source": "hacker-news"
     },
     {
-      "id": 57228,
-      "url": "https://www.qdaily.org/articles/57228/",
-      "title": "“戴上耳机，听着指令游览一座城市”，一场特殊的演出就此开始",
-      "publish_date": "2018-10-13",
+      "id": 53694,
+      "url": "https://www.qdaily.org/articles/53694/",
+      "title": "从曼谷到广州，一个塞内加尔人的搬家史｜“低端全球化”②",
+      "publish_date": "2018-05-30",
       "bucket": "longform"
     },
     {
-      "id": 9260,
-      "url": "https://www.qdaily.org/articles/9260/",
-      "title": "表情的时代来了 :D 你需要翻译吗？",
-      "publish_date": "2015-05-07",
+      "id": 8916,
+      "url": "https://www.qdaily.org/articles/8916/",
+      "title": "“中国设计”这个越来越热的话题，参加米兰家具展的设计师们会怎么看？",
+      "publish_date": "2015-04-28",
       "bucket": "longform"
     },
     {
-      "id": 33977,
-      "url": "https://www.qdaily.org/articles/33977/",
-      "title": "如今中国动画有钱了，已经不满足于做日本人的学生了",
-      "publish_date": "2016-11-01",
+      "id": 49204,
+      "url": "https://www.qdaily.org/articles/49204/",
+      "title": "跨国公司接连退出中国市场，20 多年的繁荣为何如此收场？ | 2017 商业大新闻⑥",
+      "publish_date": "2018-01-16",
       "bucket": "longform"
     },
     {
-      "id": 51077,
-      "url": "https://www.qdaily.org/articles/51077/",
-      "title": "当当这 19 年，一个与资本和泡沫搏斗的故事 | 好奇心商业史",
-      "publish_date": "2018-03-14",
+      "id": 51778,
+      "url": "https://www.qdaily.org/articles/51778/",
+      "title": "Windows 部门从微软消失，这个产品曾经普及个人电脑、塑造了软件业 | 好奇心商业史",
+      "publish_date": "2018-04-08",
       "bucket": "longform"
     },
     {
-      "id": 55499,
-      "url": "https://www.qdaily.org/articles/55499/",
-      "title": "花了8年时间把计算机“训练”成了设计师，那设计师本人是什么角色？｜100个有想法的人",
-      "publish_date": "2018-07-23",
+      "id": 63156,
+      "url": "https://www.qdaily.org/articles/63156/",
+      "title": "摆脱意识形态、摆脱现实记录义务的“私摄影”，究竟是什么？",
+      "publish_date": "2019-04-25",
       "bucket": "longform"
     },
     {
-      "id": 48638,
-      "url": "https://www.qdaily.org/articles/48638/",
-      "title": "1965 年出生在香港的吴君如，说往事都像是伤痛 | 房子和我们的生活⑫",
-      "publish_date": "2017-12-27",
+      "id": 56215,
+      "url": "https://www.qdaily.org/articles/56215/",
+      "title": "“我们待过，兴哥也待过”，华清嘉园的三个创业者  | 这里是五道口，年轻人很多 ④",
+      "publish_date": "2018-09-10",
       "bucket": "longform"
     },
     {
-      "id": 39352,
-      "url": "https://www.qdaily.org/articles/39352/",
-      "title": "可能是时候改变对蓝领的刻板印象了，顺丰快递员正在给我们这样一个启示",
-      "publish_date": "2017-03-31",
+      "id": 52688,
+      "url": "https://www.qdaily.org/articles/52688/",
+      "title": "如何理解世俗社会，它在我们的生活里为何缺位？ | 我们如何与未来相处④",
+      "publish_date": "2018-04-29",
       "bucket": "longform"
     },
     {
-      "id": 14835,
-      "url": "https://www.qdaily.org/articles/14835/",
-      "title": "从部落文化、好莱坞明星到街头日常，大师记录的光影都在这里",
-      "publish_date": "2015-09-13",
+      "id": 56934,
+      "url": "https://www.qdaily.org/articles/56934/",
+      "title": "在一场号称“未来在于我们”的全球气候行动峰会上，有着怎样的决心与冲突？",
+      "publish_date": "2018-09-30",
       "bucket": "longform"
     },
     {
-      "id": 44279,
-      "url": "https://www.qdaily.org/articles/44279/",
-      "title": "门店之外的渠道扩张已经说了两年多，为什么宜家在这件事上还是那么慢？",
-      "publish_date": "2017-08-21",
+      "id": 51067,
+      "url": "https://www.qdaily.org/articles/51067/",
+      "title": "美国快餐 Taco bell 在中国变时髦了，所谓“快休闲”的餐饮流行是什么？",
+      "publish_date": "2018-03-15",
       "bucket": "longform"
     }
   ]

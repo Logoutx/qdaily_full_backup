@@ -1,0 +1,97 @@
+{
+  "date": "2026-12-13",
+  "editor_id": "codex-v1",
+  "title": "从历史记忆到技术变迁",
+  "picks": [
+    {
+      "id": 49599,
+      "url": "https://www.qdaily.org/articles/49599/",
+      "title": "当代中国人对南京大屠杀的记忆，是如何被建构的？",
+      "publish_date": "2018-01-26",
+      "bucket": "cn-trend",
+      "hotspot": "南京大屠杀",
+      "source": "60s-weibo"
+    },
+    {
+      "id": 4718,
+      "url": "https://www.qdaily.org/articles/4718/",
+      "title": "希捷说 6 年后全世界的硬盘可能就不够用了",
+      "publish_date": "2014-12-26",
+      "bucket": "global-trend",
+      "hotspot": "Seagate has sold out all of next years HDD supply, raising prices to test demand",
+      "source": "hacker-news"
+    },
+    {
+      "id": 5067,
+      "url": "https://www.qdaily.org/articles/5067/",
+      "title": "希捷的 35 年，看你身边计算设备的变迁",
+      "publish_date": "2015-01-19",
+      "bucket": "global-trend",
+      "hotspot": "Seagate has sold out all of next years HDD supply, raising prices to test demand",
+      "source": "hacker-news"
+    },
+    {
+      "id": 53694,
+      "url": "https://www.qdaily.org/articles/53694/",
+      "title": "从曼谷到广州，一个塞内加尔人的搬家史｜“低端全球化”②",
+      "publish_date": "2018-05-30",
+      "bucket": "longform"
+    },
+    {
+      "id": 8916,
+      "url": "https://www.qdaily.org/articles/8916/",
+      "title": "“中国设计”这个越来越热的话题，参加米兰家具展的设计师们会怎么看？",
+      "publish_date": "2015-04-28",
+      "bucket": "longform"
+    },
+    {
+      "id": 49204,
+      "url": "https://www.qdaily.org/articles/49204/",
+      "title": "跨国公司接连退出中国市场，20 多年的繁荣为何如此收场？ | 2017 商业大新闻⑥",
+      "publish_date": "2018-01-16",
+      "bucket": "longform"
+    },
+    {
+      "id": 51778,
+      "url": "https://www.qdaily.org/articles/51778/",
+      "title": "Windows 部门从微软消失，这个产品曾经普及个人电脑、塑造了软件业 | 好奇心商业史",
+      "publish_date": "2018-04-08",
+      "bucket": "longform"
+    },
+    {
+      "id": 63156,
+      "url": "https://www.qdaily.org/articles/63156/",
+      "title": "摆脱意识形态、摆脱现实记录义务的“私摄影”，究竟是什么？",
+      "publish_date": "2019-04-25",
+      "bucket": "longform"
+    },
+    {
+      "id": 56215,
+      "url": "https://www.qdaily.org/articles/56215/",
+      "title": "“我们待过，兴哥也待过”，华清嘉园的三个创业者  | 这里是五道口，年轻人很多 ④",
+      "publish_date": "2018-09-10",
+      "bucket": "longform"
+    },
+    {
+      "id": 52688,
+      "url": "https://www.qdaily.org/articles/52688/",
+      "title": "如何理解世俗社会，它在我们的生活里为何缺位？ | 我们如何与未来相处④",
+      "publish_date": "2018-04-29",
+      "bucket": "longform"
+    },
+    {
+      "id": 56934,
+      "url": "https://www.qdaily.org/articles/56934/",
+      "title": "在一场号称“未来在于我们”的全球气候行动峰会上，有着怎样的决心与冲突？",
+      "publish_date": "2018-09-30",
+      "bucket": "longform"
+    },
+    {
+      "id": 51067,
+      "url": "https://www.qdaily.org/articles/51067/",
+      "title": "美国快餐 Taco bell 在中国变时髦了，所谓“快休闲”的餐饮流行是什么？",
+      "publish_date": "2018-03-15",
+      "bucket": "longform"
+    }
+  ]
+}
