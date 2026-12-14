@@ -1,96 +1,96 @@
 {
-  "date": "2026-12-13",
+  "date": "2026-12-14",
   "editor_id": "codex-v1",
-  "title": "从历史记忆到技术变迁",
+  "title": "从地震预警到城市记忆",
   "picks": [
     {
-      "id": 49599,
-      "url": "https://www.qdaily.org/articles/49599/",
-      "title": "当代中国人对南京大屠杀的记忆，是如何被建构的？",
-      "publish_date": "2018-01-26",
+      "id": 3408,
+      "title": "有一家美国公司，希望用 App 来做地震预警",
+      "publish_date": "2014-11-10",
+      "url": "https://www.qdaily.org/articles/3408/",
       "bucket": "cn-trend",
-      "hotspot": "南京大屠杀",
+      "hotspot": "甘肃发生5.8级地震居民发声",
       "source": "60s-weibo"
     },
     {
-      "id": 4718,
-      "url": "https://www.qdaily.org/articles/4718/",
-      "title": "希捷说 6 年后全世界的硬盘可能就不够用了",
-      "publish_date": "2014-12-26",
+      "id": 58301,
+      "title": "Google 下个月推出无人驾驶出租车服务，这里是一些细节",
+      "publish_date": "2018-11-15",
+      "url": "https://www.qdaily.org/articles/58301/",
       "bucket": "global-trend",
-      "hotspot": "Seagate has sold out all of next years HDD supply, raising prices to test demand",
-      "source": "hacker-news"
+      "hotspot": "waymo",
+      "source": "google-trends-US"
     },
     {
-      "id": 5067,
-      "url": "https://www.qdaily.org/articles/5067/",
-      "title": "希捷的 35 年，看你身边计算设备的变迁",
-      "publish_date": "2015-01-19",
+      "id": 57785,
+      "title": "九年测试 1287 万公里后，Waymo 商业化试运行",
+      "publish_date": "2018-10-30",
+      "url": "https://www.qdaily.org/articles/57785/",
       "bucket": "global-trend",
-      "hotspot": "Seagate has sold out all of next years HDD supply, raising prices to test demand",
-      "source": "hacker-news"
+      "hotspot": "waymo",
+      "source": "google-trends-US"
     },
     {
-      "id": 53694,
-      "url": "https://www.qdaily.org/articles/53694/",
-      "title": "从曼谷到广州，一个塞内加尔人的搬家史｜“低端全球化”②",
-      "publish_date": "2018-05-30",
+      "id": 61534,
+      "title": "公司重启，市场转移，蒋家第四代的那个设计师又写了一本书 | 100 个有想法的人",
+      "publish_date": "2019-02-26",
+      "url": "https://www.qdaily.org/articles/61534/",
       "bucket": "longform"
     },
     {
-      "id": 8916,
-      "url": "https://www.qdaily.org/articles/8916/",
-      "title": "“中国设计”这个越来越热的话题，参加米兰家具展的设计师们会怎么看？",
-      "publish_date": "2015-04-28",
+      "id": 38946,
+      "title": "动荡的 20 世纪，中国科学家的经历五味杂陈",
+      "publish_date": "2017-03-22",
+      "url": "https://www.qdaily.org/articles/38946/",
       "bucket": "longform"
     },
     {
-      "id": 49204,
-      "url": "https://www.qdaily.org/articles/49204/",
-      "title": "跨国公司接连退出中国市场，20 多年的繁荣为何如此收场？ | 2017 商业大新闻⑥",
-      "publish_date": "2018-01-16",
+      "id": 45308,
+      "title": "日本建筑师隈研吾用 11 种声音，解剖了自己近 10 年来的经典作品",
+      "publish_date": "2017-09-20",
+      "url": "https://www.qdaily.org/articles/45308/",
       "bucket": "longform"
     },
     {
-      "id": 51778,
-      "url": "https://www.qdaily.org/articles/51778/",
-      "title": "Windows 部门从微软消失，这个产品曾经普及个人电脑、塑造了软件业 | 好奇心商业史",
-      "publish_date": "2018-04-08",
+      "id": 47343,
+      "title": "双 11 又买了堆用不着的？我们为什么会有无意义的购物欲，又能怎么对抗它？ | Hack Your Life",
+      "publish_date": "2017-11-18",
+      "url": "https://www.qdaily.org/articles/47343/",
       "bucket": "longform"
     },
     {
-      "id": 63156,
-      "url": "https://www.qdaily.org/articles/63156/",
-      "title": "摆脱意识形态、摆脱现实记录义务的“私摄影”，究竟是什么？",
-      "publish_date": "2019-04-25",
+      "id": 62472,
+      "title": "这本以越战为背景的越南小说，关于逝去的青春和伤痛",
+      "publish_date": "2019-03-28",
+      "url": "https://www.qdaily.org/articles/62472/",
       "bucket": "longform"
     },
     {
-      "id": 56215,
-      "url": "https://www.qdaily.org/articles/56215/",
-      "title": "“我们待过，兴哥也待过”，华清嘉园的三个创业者  | 这里是五道口，年轻人很多 ④",
-      "publish_date": "2018-09-10",
+      "id": 49046,
+      "title": "从黑泽明到北野武，日本这110 年有着什么样的电影史？",
+      "publish_date": "2018-01-11",
+      "url": "https://www.qdaily.org/articles/49046/",
       "bucket": "longform"
     },
     {
-      "id": 52688,
-      "url": "https://www.qdaily.org/articles/52688/",
-      "title": "如何理解世俗社会，它在我们的生活里为何缺位？ | 我们如何与未来相处④",
-      "publish_date": "2018-04-29",
+      "id": 41459,
+      "title": "这四个普通人，如何抵抗平庸之恶，为正义发声？",
+      "publish_date": "2017-05-31",
+      "url": "https://www.qdaily.org/articles/41459/",
       "bucket": "longform"
     },
     {
-      "id": 56934,
-      "url": "https://www.qdaily.org/articles/56934/",
-      "title": "在一场号称“未来在于我们”的全球气候行动峰会上，有着怎样的决心与冲突？",
-      "publish_date": "2018-09-30",
+      "id": 50441,
+      "title": "谁来记住普通人呢？一场讲述城市记忆的展览试图回答这个问题",
+      "publish_date": "2018-02-22",
+      "url": "https://www.qdaily.org/articles/50441/",
       "bucket": "longform"
     },
     {
-      "id": 51067,
-      "url": "https://www.qdaily.org/articles/51067/",
-      "title": "美国快餐 Taco bell 在中国变时髦了，所谓“快休闲”的餐饮流行是什么？",
-      "publish_date": "2018-03-15",
+      "id": 48829,
+      "title": "统治欧洲近 700 年的哈布斯堡王朝，有着怎样的兴衰历史？",
+      "publish_date": "2018-01-04",
+      "url": "https://www.qdaily.org/articles/48829/",
       "bucket": "longform"
     }
   ]
