@@ -1,96 +1,94 @@
 {
-  "date": "2026-12-14",
+  "date": "2026-12-15",
   "editor_id": "codex-v1",
-  "title": "从地震预警到城市记忆",
+  "title": "从电视盒子到城市生活",
   "picks": [
     {
-      "id": 3408,
-      "title": "有一家美国公司，希望用 App 来做地震预警",
-      "publish_date": "2014-11-10",
-      "url": "https://www.qdaily.org/articles/3408/",
+      "id": 14360,
+      "title": "Apple TV 花了 8 年时间重新回到了聚光灯下，苹果的电视计划为什么这么慢？",
+      "publish_date": "2015-09-03",
+      "url": "https://www.qdaily.org/articles/14360/",
       "bucket": "cn-trend",
-      "hotspot": "甘肃发生5.8级地震居民发声",
-      "source": "60s-weibo"
+      "hotspot": "apple tv",
+      "source": "google-trends-HK"
     },
     {
-      "id": 58301,
-      "title": "Google 下个月推出无人驾驶出租车服务，这里是一些细节",
-      "publish_date": "2018-11-15",
-      "url": "https://www.qdaily.org/articles/58301/",
-      "bucket": "global-trend",
-      "hotspot": "waymo",
-      "source": "google-trends-US"
+      "id": 47333,
+      "title": "又一本关于巴菲特的书，作者是他的朋友兼《财富》编辑",
+      "publish_date": "2017-11-17",
+      "url": "https://www.qdaily.org/articles/47333/",
+      "bucket": "cn-trend",
+      "hotspot": "沃伦·巴菲特",
+      "source": "google-trends-HK"
     },
     {
-      "id": 57785,
-      "title": "九年测试 1287 万公里后，Waymo 商业化试运行",
-      "publish_date": "2018-10-30",
-      "url": "https://www.qdaily.org/articles/57785/",
-      "bucket": "global-trend",
-      "hotspot": "waymo",
-      "source": "google-trends-US"
-    },
-    {
-      "id": 61534,
-      "title": "公司重启，市场转移，蒋家第四代的那个设计师又写了一本书 | 100 个有想法的人",
-      "publish_date": "2019-02-26",
-      "url": "https://www.qdaily.org/articles/61534/",
+      "id": 63924,
+      "title": "小错误如何铸成大错，又如何利用小步骤避免事故发生？",
+      "publish_date": "2019-05-22",
+      "url": "https://www.qdaily.org/articles/63924/",
       "bucket": "longform"
     },
     {
-      "id": 38946,
-      "title": "动荡的 20 世纪，中国科学家的经历五味杂陈",
-      "publish_date": "2017-03-22",
-      "url": "https://www.qdaily.org/articles/38946/",
+      "id": 59696,
+      "title": "“钩子”、体验和思考人生，一家瑞典游戏工作室如何站稳脚跟，又不被自己的野心呛到",
+      "publish_date": "2019-01-02",
+      "url": "https://www.qdaily.org/articles/59696/",
       "bucket": "longform"
     },
     {
-      "id": 45308,
-      "title": "日本建筑师隈研吾用 11 种声音，解剖了自己近 10 年来的经典作品",
-      "publish_date": "2017-09-20",
-      "url": "https://www.qdaily.org/articles/45308/",
+      "id": 61669,
+      "title": "为什么情绪并非与生俱来，而是由个体创造出来的？",
+      "publish_date": "2019-03-01",
+      "url": "https://www.qdaily.org/articles/61669/",
       "bucket": "longform"
     },
     {
-      "id": 47343,
-      "title": "双 11 又买了堆用不着的？我们为什么会有无意义的购物欲，又能怎么对抗它？ | Hack Your Life",
-      "publish_date": "2017-11-18",
-      "url": "https://www.qdaily.org/articles/47343/",
+      "id": 55025,
+      "title": "如果你所在城市为绿地喷洒农药，你对它可能带来的问题了解多少？",
+      "publish_date": "2018-07-09",
+      "url": "https://www.qdaily.org/articles/55025/",
       "bucket": "longform"
     },
     {
-      "id": 62472,
-      "title": "这本以越战为背景的越南小说，关于逝去的青春和伤痛",
-      "publish_date": "2019-03-28",
-      "url": "https://www.qdaily.org/articles/62472/",
+      "id": 38801,
+      "title": "一个书店的生存与毁灭，与北京大学多事的围墙有关",
+      "publish_date": "2017-03-15",
+      "url": "https://www.qdaily.org/articles/38801/",
       "bucket": "longform"
     },
     {
-      "id": 49046,
-      "title": "从黑泽明到北野武，日本这110 年有着什么样的电影史？",
-      "publish_date": "2018-01-11",
-      "url": "https://www.qdaily.org/articles/49046/",
+      "id": 53627,
+      "title": "香港要取消著名的“旺角行人专用区”，关于街头空间我们应该关注什么？",
+      "publish_date": "2018-05-28",
+      "url": "https://www.qdaily.org/articles/53627/",
       "bucket": "longform"
     },
     {
-      "id": 41459,
-      "title": "这四个普通人，如何抵抗平庸之恶，为正义发声？",
-      "publish_date": "2017-05-31",
-      "url": "https://www.qdaily.org/articles/41459/",
+      "id": 37729,
+      "title": "汽车、音箱、电视、手机……身边究竟有多少设备可以记录你的一举一动？",
+      "publish_date": "2017-02-14",
+      "url": "https://www.qdaily.org/articles/37729/",
       "bucket": "longform"
     },
     {
-      "id": 50441,
-      "title": "谁来记住普通人呢？一场讲述城市记忆的展览试图回答这个问题",
-      "publish_date": "2018-02-22",
-      "url": "https://www.qdaily.org/articles/50441/",
+      "id": 31416,
+      "title": "600 亿支香烟不见了，现在的年轻人已经觉得抽烟不酷了么？",
+      "publish_date": "2016-08-25",
+      "url": "https://www.qdaily.org/articles/31416/",
       "bucket": "longform"
     },
     {
-      "id": 48829,
-      "title": "统治欧洲近 700 年的哈布斯堡王朝，有着怎样的兴衰历史？",
-      "publish_date": "2018-01-04",
-      "url": "https://www.qdaily.org/articles/48829/",
+      "id": 63997,
+      "title": "蓝牙 20 年期望落空，通信技术失败多少都有类似的原因 | 好奇心商业史",
+      "publish_date": "2019-05-24",
+      "url": "https://www.qdaily.org/articles/63997/",
+      "bucket": "longform"
+    },
+    {
+      "id": 54890,
+      "title": "戛纳电影节艺术总监的日记，几乎记录了这场电影节的一切",
+      "publish_date": "2018-07-06",
+      "url": "https://www.qdaily.org/articles/54890/",
       "bucket": "longform"
     }
   ]

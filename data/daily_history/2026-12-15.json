@@ -1,0 +1,95 @@
+{
+  "date": "2026-12-15",
+  "editor_id": "codex-v1",
+  "title": "从电视盒子到城市生活",
+  "picks": [
+    {
+      "id": 14360,
+      "title": "Apple TV 花了 8 年时间重新回到了聚光灯下，苹果的电视计划为什么这么慢？",
+      "publish_date": "2015-09-03",
+      "url": "https://www.qdaily.org/articles/14360/",
+      "bucket": "cn-trend",
+      "hotspot": "apple tv",
+      "source": "google-trends-HK"
+    },
+    {
+      "id": 47333,
+      "title": "又一本关于巴菲特的书，作者是他的朋友兼《财富》编辑",
+      "publish_date": "2017-11-17",
+      "url": "https://www.qdaily.org/articles/47333/",
+      "bucket": "cn-trend",
+      "hotspot": "沃伦·巴菲特",
+      "source": "google-trends-HK"
+    },
+    {
+      "id": 63924,
+      "title": "小错误如何铸成大错，又如何利用小步骤避免事故发生？",
+      "publish_date": "2019-05-22",
+      "url": "https://www.qdaily.org/articles/63924/",
+      "bucket": "longform"
+    },
+    {
+      "id": 59696,
+      "title": "“钩子”、体验和思考人生，一家瑞典游戏工作室如何站稳脚跟，又不被自己的野心呛到",
+      "publish_date": "2019-01-02",
+      "url": "https://www.qdaily.org/articles/59696/",
+      "bucket": "longform"
+    },
+    {
+      "id": 61669,
+      "title": "为什么情绪并非与生俱来，而是由个体创造出来的？",
+      "publish_date": "2019-03-01",
+      "url": "https://www.qdaily.org/articles/61669/",
+      "bucket": "longform"
+    },
+    {
+      "id": 55025,
+      "title": "如果你所在城市为绿地喷洒农药，你对它可能带来的问题了解多少？",
+      "publish_date": "2018-07-09",
+      "url": "https://www.qdaily.org/articles/55025/",
+      "bucket": "longform"
+    },
+    {
+      "id": 38801,
+      "title": "一个书店的生存与毁灭，与北京大学多事的围墙有关",
+      "publish_date": "2017-03-15",
+      "url": "https://www.qdaily.org/articles/38801/",
+      "bucket": "longform"
+    },
+    {
+      "id": 53627,
+      "title": "香港要取消著名的“旺角行人专用区”，关于街头空间我们应该关注什么？",
+      "publish_date": "2018-05-28",
+      "url": "https://www.qdaily.org/articles/53627/",
+      "bucket": "longform"
+    },
+    {
+      "id": 37729,
+      "title": "汽车、音箱、电视、手机……身边究竟有多少设备可以记录你的一举一动？",
+      "publish_date": "2017-02-14",
+      "url": "https://www.qdaily.org/articles/37729/",
+      "bucket": "longform"
+    },
+    {
+      "id": 31416,
+      "title": "600 亿支香烟不见了，现在的年轻人已经觉得抽烟不酷了么？",
+      "publish_date": "2016-08-25",
+      "url": "https://www.qdaily.org/articles/31416/",
+      "bucket": "longform"
+    },
+    {
+      "id": 63997,
+      "title": "蓝牙 20 年期望落空，通信技术失败多少都有类似的原因 | 好奇心商业史",
+      "publish_date": "2019-05-24",
+      "url": "https://www.qdaily.org/articles/63997/",
+      "bucket": "longform"
+    },
+    {
+      "id": 54890,
+      "title": "戛纳电影节艺术总监的日记，几乎记录了这场电影节的一切",
+      "publish_date": "2018-07-06",
+      "url": "https://www.qdaily.org/articles/54890/",
+      "bucket": "longform"
+    }
+  ]
+}
