@@ -1,94 +1,92 @@
 {
-  "date": "2026-12-17",
+  "date": "2026-12-18",
   "editor_id": "codex-v1",
-  "title": "从足球到城市街巷",
+  "title": "从指数基金到生活故事",
   "picks": [
     {
-      "id": 28616,
-      "title": "中国职业足球联盟将在年内成立，这是个什么机构？",
-      "publish_date": "2016-06-23",
-      "url": "https://www.qdaily.org/articles/28616/",
+      "id": 60396,
+      "title": "先锋基金创始人、指数基金教父约翰·博格尔去世",
+      "publish_date": "2019-01-18",
+      "url": "https://www.qdaily.org/articles/60396/",
       "bucket": "cn-trend",
-      "hotspot": "如何评价中国足协主席宋凯称「中国足球绝对值得投资，当下是最好时代窗口」？",
-      "source": "60s-zhihu"
+      "hotspot": "交易型开放式指数基金",
+      "source": "google-trends-TW"
     },
     {
-      "id": 47783,
-      "title": "集结了67个角色的《复仇者联盟 3》，发布了首款预告",
-      "publish_date": "2017-12-01",
-      "url": "https://www.qdaily.org/articles/47783/",
-      "bucket": "cn-trend",
-      "hotspot": "如何看待《复仇者联盟5》开分6.3，系列最低，高了还是低了？实至名归吗？",
-      "source": "60s-zhihu"
-    },
-    {
-      "id": 30906,
-      "title": "如何做一家性感的小公司？ | 也许欧洲有答案⑤",
-      "publish_date": "2016-08-12",
-      "url": "https://www.qdaily.org/articles/30906/",
+      "id": 12101,
+      "title": "亚马逊上线二十年了，网购这件事都发生了哪些变化？| 好奇心商业史",
+      "publish_date": "2015-07-15",
+      "url": "https://www.qdaily.org/articles/12101/",
       "bucket": "longform"
     },
     {
-      "id": 47624,
-      "title": "2017 最佳独立杂志榜单出炉，没有独立精神，就没有好杂志",
-      "publish_date": "2017-11-27",
-      "url": "https://www.qdaily.org/articles/47624/",
+      "id": 45543,
+      "title": "最后一个老牌子 HTC 也卖了手机团队，老一代智能手机品牌都是怎么消亡的？ | 好奇心商业史",
+      "publish_date": "2017-09-26",
+      "url": "https://www.qdaily.org/articles/45543/",
       "bucket": "longform"
     },
     {
-      "id": 45145,
-      "title": "王小波书信集《爱你就像爱生命》再版，李银河聊了王小波、小说和其他",
-      "publish_date": "2017-09-17",
-      "url": "https://www.qdaily.org/articles/45145/",
+      "id": 59616,
+      "title": "一个回沪知青家庭，从铀矿工人到上海老城厢的住户 | 房子和我们的生活⑲",
+      "publish_date": "2018-12-25",
+      "url": "https://www.qdaily.org/articles/59616/",
       "bucket": "longform"
     },
     {
-      "id": 61102,
-      "title": "一位厨师研究了在中国“吃饭和城市的关系”，这是他的生意的开端 | 了不起的小工作室",
-      "publish_date": "2019-02-12",
-      "url": "https://www.qdaily.org/articles/61102/",
+      "id": 25782,
+      "title": "公司里 40 来岁的人都去哪儿了？",
+      "publish_date": "2016-04-21",
+      "url": "https://www.qdaily.org/articles/25782/",
       "bucket": "longform"
     },
     {
-      "id": 40067,
-      "title": "“看起来特别的商品”越来越有人气，它背后的设计者们都在想什么？",
-      "publish_date": "2017-04-25",
-      "url": "https://www.qdaily.org/articles/40067/",
+      "id": 47526,
+      "title": "80 多年前喝着鸡尾酒的 3 个哲学家，如何创造了存在主义？",
+      "publish_date": "2017-11-28",
+      "url": "https://www.qdaily.org/articles/47526/",
       "bucket": "longform"
     },
     {
-      "id": 19234,
-      "title": "你在银幕上看到了一堆英国戏剧，这背后到底是怎样一个故事？",
-      "publish_date": "2015-12-24",
-      "url": "https://www.qdaily.org/articles/19234/",
+      "id": 38558,
+      "title": "哪些建筑是革新，哪些只是潮流？读读这本1400年建筑史",
+      "publish_date": "2017-03-14",
+      "url": "https://www.qdaily.org/articles/38558/",
       "bucket": "longform"
     },
     {
-      "id": 49918,
-      "title": "一个设计师和他最熟悉的路上的 6 个记忆线索，有些已经消失",
-      "publish_date": "2018-02-05",
-      "url": "https://www.qdaily.org/articles/49918/",
+      "id": 51109,
+      "title": "新加坡设计周上，一场自下而上的大型聚会是如何诞生的？",
+      "publish_date": "2018-03-17",
+      "url": "https://www.qdaily.org/articles/51109/",
       "bucket": "longform"
     },
     {
-      "id": 40944,
-      "title": "拍《铁西区》的导演王兵，又拍了一部 15 小时的纪录片",
-      "publish_date": "2017-05-18",
-      "url": "https://www.qdaily.org/articles/40944/",
+      "id": 48147,
+      "title": "83 岁的徐小虎，可能是艺术史界唯一敢说出皇帝没穿衣服的人",
+      "publish_date": "2017-12-13",
+      "url": "https://www.qdaily.org/articles/48147/",
       "bucket": "longform"
     },
     {
-      "id": 52945,
-      "title": "常年“不务正业”的英国建筑师团体，为什么做出的作品额外让人关注？",
-      "publish_date": "2018-05-16",
-      "url": "https://www.qdaily.org/articles/52945/",
+      "id": 43138,
+      "title": "萨义德生前最后一本著作，再次捍卫了真正的人文主义",
+      "publish_date": "2017-07-18",
+      "url": "https://www.qdaily.org/articles/43138/",
       "bucket": "longform"
     },
     {
-      "id": 43228,
-      "title": "想和平解决僵局和激烈冲突，你可能需要一点谈判的技能",
-      "publish_date": "2017-07-20",
-      "url": "https://www.qdaily.org/articles/43228/",
+      "id": 57468,
+      "title": "从名人肖像到各种街拍，这是摄影师简·鲍恩的精选集",
+      "publish_date": "2018-10-18",
+      "url": "https://www.qdaily.org/articles/57468/",
+      "bucket": "longform"
+    },
+    {
+      "id": 46761,
+      "title": "生锈的金属，在多大程度上改变了人类社会？",
+      "publish_date": "2017-11-01",
+      "url": "https://www.qdaily.org/articles/46761/",
       "bucket": "longform"
     }
   ]
