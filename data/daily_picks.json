@@ -1,92 +1,92 @@
 {
-  "date": "2026-12-18",
+  "date": "2026-12-19",
   "editor_id": "codex-v1",
-  "title": "从指数基金到生活故事",
+  "title": "从电影票房到城市故事",
   "picks": [
     {
-      "id": 60396,
-      "title": "先锋基金创始人、指数基金教父约翰·博格尔去世",
-      "publish_date": "2019-01-18",
-      "url": "https://www.qdaily.org/articles/60396/",
+      "id": 52641,
+      "title": "《复仇者联盟 3》即将上映，它的首周末票房能打破多少纪录？",
+      "publish_date": "2018-04-27",
+      "url": "https://www.qdaily.org/articles/52641/",
       "bucket": "cn-trend",
-      "hotspot": "交易型开放式指数基金",
-      "source": "google-trends-TW"
+      "hotspot": "如何评价《复仇者联盟5》上映首日，国内上百万人退票，大盘退票率16%？这个比例在院线里属于什么水平？",
+      "source": "60s-zhihu"
     },
     {
-      "id": 12101,
-      "title": "亚马逊上线二十年了，网购这件事都发生了哪些变化？| 好奇心商业史",
-      "publish_date": "2015-07-15",
-      "url": "https://www.qdaily.org/articles/12101/",
+      "id": 31290,
+      "title": "四年卖了200万册，中国人怎么就这么喜欢《自控力》这本书？| 六个图书编辑的故事④",
+      "publish_date": "2016-08-22",
+      "url": "https://www.qdaily.org/articles/31290/",
       "bucket": "longform"
     },
     {
-      "id": 45543,
-      "title": "最后一个老牌子 HTC 也卖了手机团队，老一代智能手机品牌都是怎么消亡的？ | 好奇心商业史",
-      "publish_date": "2017-09-26",
-      "url": "https://www.qdaily.org/articles/45543/",
+      "id": 27492,
+      "title": "一早做到“3 块运费，30 分钟送达”的丽华快餐，为何跟不上现在的外卖大潮了？",
+      "publish_date": "2016-05-30",
+      "url": "https://www.qdaily.org/articles/27492/",
       "bucket": "longform"
     },
     {
-      "id": 59616,
-      "title": "一个回沪知青家庭，从铀矿工人到上海老城厢的住户 | 房子和我们的生活⑲",
-      "publish_date": "2018-12-25",
-      "url": "https://www.qdaily.org/articles/59616/",
+      "id": 35928,
+      "title": "1930 年代的西班牙内战，一段被“精心伪装”的历史",
+      "publish_date": "2016-12-30",
+      "url": "https://www.qdaily.org/articles/35928/",
       "bucket": "longform"
     },
     {
-      "id": 25782,
-      "title": "公司里 40 来岁的人都去哪儿了？",
-      "publish_date": "2016-04-21",
-      "url": "https://www.qdaily.org/articles/25782/",
+      "id": 51610,
+      "title": "经济上“无用”而情感上“无价”的儿童，是如何出现的？",
+      "publish_date": "2018-03-29",
+      "url": "https://www.qdaily.org/articles/51610/",
       "bucket": "longform"
     },
     {
-      "id": 47526,
-      "title": "80 多年前喝着鸡尾酒的 3 个哲学家，如何创造了存在主义？",
-      "publish_date": "2017-11-28",
-      "url": "https://www.qdaily.org/articles/47526/",
+      "id": 63384,
+      "title": "这部旅行文学经典，讲述了巴尔干 600 年的历史与现实",
+      "publish_date": "2019-04-29",
+      "url": "https://www.qdaily.org/articles/63384/",
       "bucket": "longform"
     },
     {
-      "id": 38558,
-      "title": "哪些建筑是革新，哪些只是潮流？读读这本1400年建筑史",
-      "publish_date": "2017-03-14",
-      "url": "https://www.qdaily.org/articles/38558/",
+      "id": 39971,
+      "title": "大量街边店相继消失，上海到底想变成怎样一个城市？ | 正在消失的那个上海③",
+      "publish_date": "2017-04-20",
+      "url": "https://www.qdaily.org/articles/39971/",
       "bucket": "longform"
     },
     {
-      "id": 51109,
-      "title": "新加坡设计周上，一场自下而上的大型聚会是如何诞生的？",
-      "publish_date": "2018-03-17",
-      "url": "https://www.qdaily.org/articles/51109/",
+      "id": 42894,
+      "title": "两个 30 多年里都在联手做童书的人，怎么看待为孩子创作内容这件事？",
+      "publish_date": "2017-07-13",
+      "url": "https://www.qdaily.org/articles/42894/",
       "bucket": "longform"
     },
     {
-      "id": 48147,
-      "title": "83 岁的徐小虎，可能是艺术史界唯一敢说出皇帝没穿衣服的人",
-      "publish_date": "2017-12-13",
-      "url": "https://www.qdaily.org/articles/48147/",
+      "id": 24247,
+      "title": "在过去的 50 年里，Vans 是如何变成滑板鞋的标志，又如何把它变成了一段历史？",
+      "publish_date": "2016-03-22",
+      "url": "https://www.qdaily.org/articles/24247/",
       "bucket": "longform"
     },
     {
-      "id": 43138,
-      "title": "萨义德生前最后一本著作，再次捍卫了真正的人文主义",
-      "publish_date": "2017-07-18",
-      "url": "https://www.qdaily.org/articles/43138/",
+      "id": 22915,
+      "title": "这个复印机公司，曾经有机会比苹果和微软加起来还大",
+      "publish_date": "2016-02-27",
+      "url": "https://www.qdaily.org/articles/22915/",
       "bucket": "longform"
     },
     {
-      "id": 57468,
-      "title": "从名人肖像到各种街拍，这是摄影师简·鲍恩的精选集",
-      "publish_date": "2018-10-18",
-      "url": "https://www.qdaily.org/articles/57468/",
+      "id": 31740,
+      "title": "今年夏天好莱坞被续集害惨了，它究竟是如何走进这个坑，又为何跳不出来？",
+      "publish_date": "2016-09-02",
+      "url": "https://www.qdaily.org/articles/31740/",
       "bucket": "longform"
     },
     {
-      "id": 46761,
-      "title": "生锈的金属，在多大程度上改变了人类社会？",
-      "publish_date": "2017-11-01",
-      "url": "https://www.qdaily.org/articles/46761/",
+      "id": 16376,
+      "title": "IMDb 25 周年，它记录了好莱坞的数据，更改变了好莱坞的口味 | 好奇心商业史",
+      "publish_date": "2015-10-21",
+      "url": "https://www.qdaily.org/articles/16376/",
       "bucket": "longform"
     }
   ]
