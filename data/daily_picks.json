@@ -1,92 +1,94 @@
 {
-  "date": "2026-12-19",
+  "date": "2026-12-20",
   "editor_id": "codex-v1",
-  "title": "从电影票房到城市故事",
+  "title": "从历史关系到城市生活",
   "picks": [
     {
-      "id": 52641,
-      "title": "《复仇者联盟 3》即将上映，它的首周末票房能打破多少纪录？",
-      "publish_date": "2018-04-27",
-      "url": "https://www.qdaily.org/articles/52641/",
+      "id": 38163,
+      "title": "「万物简史」1928，中日关系宿命之年",
+      "publish_date": "2017-02-25",
+      "url": "https://www.qdaily.org/articles/38163/",
       "bucket": "cn-trend",
-      "hotspot": "如何评价《复仇者联盟5》上映首日，国内上百万人退票，大盘退票率16%？这个比例在院线里属于什么水平？",
+      "hotspot": "中日关系",
+      "source": "google-trends-HK"
+    },
+    {
+      "id": 59717,
+      "title": "《科学》揭晓“年度科学突破”，“细胞进阶地图”获得一致青睐",
+      "publish_date": "2018-12-27",
+      "url": "https://www.qdaily.org/articles/59717/",
+      "bucket": "cn-trend",
+      "hotspot": "Science 把 2026 年度科学突破授予「AI 改变数学」，对于这个结果你会意外吗？",
       "source": "60s-zhihu"
     },
     {
-      "id": 31290,
-      "title": "四年卖了200万册，中国人怎么就这么喜欢《自控力》这本书？| 六个图书编辑的故事④",
-      "publish_date": "2016-08-22",
-      "url": "https://www.qdaily.org/articles/31290/",
+      "id": 34671,
+      "title": "社会学家韦伯到底是个自由主义者，还是德国民族主义者？",
+      "publish_date": "2016-11-22",
+      "url": "https://www.qdaily.org/articles/34671/",
       "bucket": "longform"
     },
     {
-      "id": 27492,
-      "title": "一早做到“3 块运费，30 分钟送达”的丽华快餐，为何跟不上现在的外卖大潮了？",
-      "publish_date": "2016-05-30",
-      "url": "https://www.qdaily.org/articles/27492/",
+      "id": 64028,
+      "title": "西方历史独有的特征是什么，什么可说是其准则？",
+      "publish_date": "2019-05-27",
+      "url": "https://www.qdaily.org/articles/64028/",
       "bucket": "longform"
     },
     {
-      "id": 35928,
-      "title": "1930 年代的西班牙内战，一段被“精心伪装”的历史",
-      "publish_date": "2016-12-30",
-      "url": "https://www.qdaily.org/articles/35928/",
+      "id": 40573,
+      "title": "这本博物学指南，可以帮助你建造属于自己的好奇心橱柜",
+      "publish_date": "2017-05-09",
+      "url": "https://www.qdaily.org/articles/40573/",
       "bucket": "longform"
     },
     {
-      "id": 51610,
-      "title": "经济上“无用”而情感上“无价”的儿童，是如何出现的？",
-      "publish_date": "2018-03-29",
-      "url": "https://www.qdaily.org/articles/51610/",
+      "id": 37412,
+      "title": "一本典型的美国小说，关于两个小人物创造了超级英雄漫画的热潮",
+      "publish_date": "2017-02-03",
+      "url": "https://www.qdaily.org/articles/37412/",
       "bucket": "longform"
     },
     {
-      "id": 63384,
-      "title": "这部旅行文学经典，讲述了巴尔干 600 年的历史与现实",
-      "publish_date": "2019-04-29",
-      "url": "https://www.qdaily.org/articles/63384/",
+      "id": 59709,
+      "title": "从经济学观点看，为什么说无政府状态比我们想象的奏效？",
+      "publish_date": "2018-12-26",
+      "url": "https://www.qdaily.org/articles/59709/",
       "bucket": "longform"
     },
     {
-      "id": 39971,
-      "title": "大量街边店相继消失，上海到底想变成怎样一个城市？ | 正在消失的那个上海③",
-      "publish_date": "2017-04-20",
-      "url": "https://www.qdaily.org/articles/39971/",
+      "id": 60099,
+      "title": "“有弯有直”剧团的最后一场演出，“大家分享的故事依然都是真的”",
+      "publish_date": "2019-01-09",
+      "url": "https://www.qdaily.org/articles/60099/",
       "bucket": "longform"
     },
     {
-      "id": 42894,
-      "title": "两个 30 多年里都在联手做童书的人，怎么看待为孩子创作内容这件事？",
-      "publish_date": "2017-07-13",
-      "url": "https://www.qdaily.org/articles/42894/",
+      "id": 61750,
+      "title": "因为想让影像被严肃对待，一位摄影师做了名为“无像”的出版生意 | 了不起的小工作室",
+      "publish_date": "2019-03-13",
+      "url": "https://www.qdaily.org/articles/61750/",
       "bucket": "longform"
     },
     {
-      "id": 24247,
-      "title": "在过去的 50 年里，Vans 是如何变成滑板鞋的标志，又如何把它变成了一段历史？",
-      "publish_date": "2016-03-22",
-      "url": "https://www.qdaily.org/articles/24247/",
+      "id": 43238,
+      "title": "上千万人跟着互联网公司打零工，他们到底过着什么样的生活？",
+      "publish_date": "2017-07-21",
+      "url": "https://www.qdaily.org/articles/43238/",
       "bucket": "longform"
     },
     {
-      "id": 22915,
-      "title": "这个复印机公司，曾经有机会比苹果和微软加起来还大",
-      "publish_date": "2016-02-27",
-      "url": "https://www.qdaily.org/articles/22915/",
+      "id": 33360,
+      "title": "北京这一拨拨旧城改造，能改出一种新生活，还只是一种新谈资？｜老北京死了吗（1）",
+      "publish_date": "2016-10-16",
+      "url": "https://www.qdaily.org/articles/33360/",
       "bucket": "longform"
     },
     {
-      "id": 31740,
-      "title": "今年夏天好莱坞被续集害惨了，它究竟是如何走进这个坑，又为何跳不出来？",
-      "publish_date": "2016-09-02",
-      "url": "https://www.qdaily.org/articles/31740/",
-      "bucket": "longform"
-    },
-    {
-      "id": 16376,
-      "title": "IMDb 25 周年，它记录了好莱坞的数据，更改变了好莱坞的口味 | 好奇心商业史",
-      "publish_date": "2015-10-21",
-      "url": "https://www.qdaily.org/articles/16376/",
+      "id": 62173,
+      "title": "反垄断究竟是在反对什么②：为什么洛克菲勒和盖茨比苹果更让人恐惧？",
+      "publish_date": "2019-03-19",
+      "url": "https://www.qdaily.org/articles/62173/",
       "bucket": "longform"
     }
   ]
