@@ -1,90 +1,92 @@
 {
-  "date": "2026-12-21",
+  "date": "2026-12-22",
   "editor_id": "codex-v1",
-  "title": "城市与人的故事",
+  "title": "从芯片到生活与写作",
   "picks": [
     {
-      "id": 58362,
-      "title": "你也变成了一个士绅化审美病毒的携带者吗？| 100 个生活大问题",
-      "publish_date": "2018-11-16",
-      "url": "https://www.qdaily.org/articles/58362/",
+      "id": 31832,
+      "title": "英伟达说自己是一家人工智能公司，它指的是什么？",
+      "publish_date": "2016-09-05",
+      "url": "https://www.qdaily.org/articles/31832/",
+      "bucket": "cn-trend",
+      "hotspot": "英伟达",
+      "source": "google-trends-HK"
+    },
+    {
+      "id": 43608,
+      "title": "伊朗导演阿巴斯的另一个身份是诗人，请来读读这些句子",
+      "publish_date": "2017-08-03",
+      "url": "https://www.qdaily.org/articles/43608/",
       "bucket": "longform"
     },
     {
-      "id": 40218,
-      "title": "从后街到购物中心，700 米街上的 4 种商业形态 | 作为标本的上海南京西路①",
-      "publish_date": "2017-05-02",
-      "url": "https://www.qdaily.org/articles/40218/",
+      "id": 20841,
+      "title": "那个为 Beats 设计耳机的艺术家，笔下有一个华丽的奇幻世界",
+      "publish_date": "2016-01-23",
+      "url": "https://www.qdaily.org/articles/20841/",
       "bucket": "longform"
     },
     {
-      "id": 50670,
-      "title": "关于难民问题，你可以听听社会学大师鲍曼的意见",
-      "publish_date": "2018-03-01",
-      "url": "https://www.qdaily.org/articles/50670/",
+      "id": 9918,
+      "title": "为京东兼职送一天快递是怎样一种体验？",
+      "publish_date": "2015-05-26",
+      "url": "https://www.qdaily.org/articles/9918/",
       "bucket": "longform"
     },
     {
-      "id": 52170,
-      "title": "一个摄影师拍摄了一组“介于真实和虚假之间”的建筑，他取名为“波将金村庄”",
-      "publish_date": "2018-04-20",
-      "url": "https://www.qdaily.org/articles/52170/",
+      "id": 53445,
+      "title": "一个人盖五层楼，第 13 年，为未来 200 年的“纯手工”建筑 | 吉井忍的二次会",
+      "publish_date": "2018-05-22",
+      "url": "https://www.qdaily.org/articles/53445/",
       "bucket": "longform"
     },
     {
-      "id": 58062,
-      "title": "把废料做成流行的瑞士包袋 Freitag ，贩卖的到底是什么？| 市场发明家",
-      "publish_date": "2018-11-14",
-      "url": "https://www.qdaily.org/articles/58062/",
+      "id": 52682,
+      "title": "正视历史，接受批评，是人类得以进步的原因 | 我们如何与未来相处⑤",
+      "publish_date": "2018-05-12",
+      "url": "https://www.qdaily.org/articles/52682/",
       "bucket": "longform"
     },
     {
-      "id": 54142,
-      "title": "科学意味着什么，它对我们有什么意义？",
-      "publish_date": "2018-06-11",
-      "url": "https://www.qdaily.org/articles/54142/",
+      "id": 59458,
+      "title": "关于小说的审美、作家的风格和作品的价值，这是毕飞宇、格非和苏童的看法",
+      "publish_date": "2018-12-19",
+      "url": "https://www.qdaily.org/articles/59458/",
       "bucket": "longform"
     },
     {
-      "id": 61702,
-      "title": "韩国资深出版人金彦镐：书籍如何推动了韩国社会的转型与发展？ | 访谈录",
-      "publish_date": "2019-03-05",
-      "url": "https://www.qdaily.org/articles/61702/",
+      "id": 57753,
+      "title": "游戏机制渗透并渐渐塑造了现实世界，你是否也一样认为理所当然？",
+      "publish_date": "2018-10-29",
+      "url": "https://www.qdaily.org/articles/57753/",
       "bucket": "longform"
     },
     {
-      "id": 42739,
-      "title": "中土世界里贝伦与露西恩的故事，被单独整理编辑出版了",
-      "publish_date": "2017-07-06",
-      "url": "https://www.qdaily.org/articles/42739/",
+      "id": 35705,
+      "title": "为什么报纸数字化那么难，而且全球都是这样？",
+      "publish_date": "2016-12-19",
+      "url": "https://www.qdaily.org/articles/35705/",
       "bucket": "longform"
     },
     {
-      "id": 59164,
-      "title": "蔡康永：如果墓碑上写一行字，我不要被介绍成“这是一个讲情商的人 ”| 访谈录",
-      "publish_date": "2018-12-12",
-      "url": "https://www.qdaily.org/articles/59164/",
+      "id": 41531,
+      "title": "忽必烈和他的蒙古帝国，是个破坏中国文明的野蛮入侵者？",
+      "publish_date": "2017-06-05",
+      "url": "https://www.qdaily.org/articles/41531/",
       "bucket": "longform"
     },
     {
-      "id": 53694,
-      "title": "从曼谷到广州，一个塞内加尔人的搬家史｜“低端全球化”②",
-      "publish_date": "2018-05-30",
-      "url": "https://www.qdaily.org/articles/53694/",
+      "id": 55554,
+      "title": "一个英国女孩去了中国，啥都吃了，后果呢？",
+      "publish_date": "2018-07-24",
+      "url": "https://www.qdaily.org/articles/55554/",
       "bucket": "longform"
     },
     {
-      "id": 40344,
-      "title": "她的工作，是用自己的好奇心“不断挑战人们对博物馆的成见”",
-      "publish_date": "2017-05-02",
-      "url": "https://www.qdaily.org/articles/40344/",
-      "bucket": "longform"
-    },
-    {
-      "id": 48824,
-      "title": "比利时曾经的非洲殖民地刚果，如何从恐怖走向了独立？",
-      "publish_date": "2018-01-03",
-      "url": "https://www.qdaily.org/articles/48824/",
+      "id": 50150,
+      "title": "一周不看任何社交网络，生活发生了什么变化？| 春节打败无聊",
+      "publish_date": "2018-02-18",
+      "url": "https://www.qdaily.org/articles/50150/",
       "bucket": "longform"
     }
   ]
