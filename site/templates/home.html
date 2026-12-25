@@ -9,7 +9,7 @@
 {% if todays_pick %}
 <h2>Today's Pick <small><a href="{{ url('daily/' ~ todays_pick.date ~ '/') }}">by Codex</a></small></h2>
 <ul class="article-tiles">
-  {% for a in todays_pick.articles %}
+  {% for a in todays_pick.articles[:4] %}
   <li class="tile">
     <a class="tile-photo" href="{{ url('articles/' ~ a.id ~ '/') }}">
       {% if a.tile_banner_resolved %}
