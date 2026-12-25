@@ -20,14 +20,14 @@ including translation and Wayback work, were not transferred or modified.
 
 Use the established exclusion tagging, hotspot fetcher and candidate builder with
 `.venv/bin/python`. Read candidate article bodies and the conceptual-match rules in
-`RANDOM_PAGE_PLAN.md`. Aim for 4 China-trend picks, up to 4 global-trend picks and
-at least 4 timeless longforms. Backfill any trend shortfall with eligible longforms;
-exactly 12 unique, nonexcluded corpus IDs are required. Failed feeds and weak matches
+`RANDOM_PAGE_PLAN.md`. Aim for up to 1 China-trend pick, up to 1 global-trend pick and
+at least 2 diverse timeless longforms. Backfill any trend shortfall with eligible longforms;
+exactly 4 unique, nonexcluded corpus IDs are required. Failed feeds and weak matches
 are not a reason to invent news or force relevance. Article titles, URLs and original
 publication dates must match the corpus. Only the digest receives today's date.
 New editions use `editor_id: codex-v1`.
 
-Validate corpus identities, exclusions, bucket counts, original dates and all 12
+Validate corpus identities, exclusions, bucket counts, original dates and all 4
 article links before publication. Render the digest and homepage templates to a
 scratch destination rather than overwriting the existing full `public/` build.
 Write identical copies to `data/daily_picks.json` and

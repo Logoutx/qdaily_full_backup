@@ -105,28 +105,14 @@ lexical = 0.00):
   echoes) — uninstallable on the current Python 3.14 venv; needs a ≤3.12 venv + ~120MB
   model. Improves recall, not judgment (steps 4–5 stay).
 
-## Daily composition (decided 2026-06-17) — 12 picks = 4 + 4 + 4
-Each day's "Today's Pick" is **12 articles** in three internal buckets:
-- **4 China-trend** — echoes of Weibo/Zhihu/Douyin/Toutiao hot search (lexical
-  matcher works well here; same-language).
-- **4 global-trend** — echoes of Hacker News / Google Trends, via the
-  conceptual-bridge method above.
-- **4 serendipity longform** — random timeless 长文章 (the original "random page"
-  idea); no trend needed, pure evergreen discovery.
+## Daily composition (updated 2026-12-25) — 4 picks
 
-Display is a **uniform 12-tile grid** (front-page tile format, 4-up × 3 rows) —
-the bucket is an INTERNAL selection rule, NOT shown as a label (consistent with the
-"no trend reference / no explanatory prose" decisions). Add an internal `bucket`
-field (`cn-trend` | `global-trend` | `longform`) per pick in `daily_picks.json` for
-the editor-tournament attribution; it is not rendered.
-
-**Binding constraint + fallback:** the **global-trend** bucket is the one that may
-not fill — most days fewer than 4 global trends have a *meaningful* archive echo,
-and the skip gate forbids forcing weak matches. Rule: fill each trend bucket only
-with matches that pass the gate; **any shortfall spills into the serendipity-longform
-bucket** (always available, ~3k 长文章), so the page is always 12 but never padded
-with junk. So the real floor is "≥0 trend echoes + longform backfill = 12"; on a
-strong news day it's a clean 4 + 4 + 4.
+Each new edition contains exactly 4 distinct eligible articles: up to 1 China-trend
+match, up to 1 global-trend match, and at least 2 diverse timeless longforms.
+Backfill either trend shortfall with additional longforms. Apply the conceptual and
+identity skip gates above; never force a match. Buckets remain internal metadata.
+Render all picks in the existing responsive grid. Historical 12-article editions
+remain unchanged and must continue to render all their articles.
 
 ## Build order
 v1a fetcher (now, local test) → v1b matcher (local test) → v1c render/template +

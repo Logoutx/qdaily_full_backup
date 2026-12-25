@@ -1,7 +1,7 @@
 """
 Assemble the daily "Today's Pick" CANDIDATE bundle (deterministic / model-free).
 
-Three buckets feed the final 12-pick page (4 cn-trend + 4 global-trend + 4 longform):
+Three buckets feed the final 4-pick page (up to 1 cn-trend + up to 1 global-trend + at least 2 longform):
   * cn-trend     — lexical (char-bigram) matches of Chinese-language hot-search
                    trends against the archive. Reliable: same language.
   * global-trend — raw global trends (Hacker News / Google US-GB-JP). Lexical
@@ -158,7 +158,7 @@ def main() -> int:
 
     bundle = {
         "date": args.date,
-        "buckets": {"cn_trend": 4, "global_trend": 4, "longform": 4},
+        "buckets": {"cn_trend": 1, "global_trend": 1, "longform": 2},
         "cn_candidates": cn_candidates,
         "global_trends": global_trends,
         "longform_pool": longform_pool,
