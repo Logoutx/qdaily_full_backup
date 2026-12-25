@@ -1,98 +1,102 @@
 {
-  "date": "2026-12-24",
+  "date": "2026-12-25",
   "editor_id": "codex-v1",
-  "title": "从产业变迁到日常生活",
+  "title": "从节日习俗到技术边界",
   "picks": [
     {
-      "id": 10104,
-      "title": "中国手机市场正在饱和，影响了全球增长",
-      "publish_date": "2015-06-05",
-      "url": "https://www.qdaily.org/articles/10104/",
+      "id": 19760,
+      "title": "为什么日本人爱去肯德基过圣诞节？",
+      "publish_date": "2015-12-26",
+      "url": "https://www.qdaily.org/articles/19760/",
       "bucket": "cn-trend",
-      "hotspot": "雷军：中国手机市场竞争太离谱",
-      "source": "60s-toutiao"
+      "hotspot": "圣诞节",
+      "source": "60s-weibo"
     },
     {
-      "id": 51888,
-      "title": "上海交警在全市严查非法网约车，并禁止美团打车低价竞争",
-      "publish_date": "2018-04-09",
-      "url": "https://www.qdaily.org/articles/51888/",
+      "id": 59292,
+      "title": "日本年度汉字“灾”，代表日本经历了多灾多难的一年",
+      "publish_date": "2018-12-14",
+      "url": "https://www.qdaily.org/articles/59292/",
       "bucket": "cn-trend",
-      "hotspot": "上海回应网约车运力",
-      "source": "60s-toutiao"
+      "hotspot": "日本将「岚」选为 2026 年度汉字，浓缩了日本怎样的年度记忆？又折射出哪些社会情绪？",
+      "source": "60s-zhihu"
     },
     {
-      "id": 53387,
-      "title": "中美宣布停止贸易摩擦，达成了一些条件",
-      "publish_date": "2018-05-20",
-      "url": "https://www.qdaily.org/articles/53387/",
+      "id": 35378,
+      "title": "关于吃和健康，蛋白质真的越多越好吗？",
+      "publish_date": "2016-12-09",
+      "url": "https://www.qdaily.org/articles/35378/",
       "bucket": "cn-trend",
-      "hotspot": "美宣布将延长中美贸易休战协议半年",
-      "source": "60s-toutiao"
+      "hotspot": "不吃蛋白质真的无法合成肌肉吗？吃了米饭馒头不是一样有力气吗？",
+      "source": "60s-zhihu"
     },
     {
-      "id": 57578,
-      "title": "除了扫地机器人之外，我们还能开发出更先进的家用机器人吗？",
-      "publish_date": "2018-10-25",
-      "url": "https://www.qdaily.org/articles/57578/",
+      "id": 56252,
+      "title": "《影》海外口碑不俗，张艺谋借机谈了谈他的创作理念",
+      "publish_date": "2018-09-11",
+      "url": "https://www.qdaily.org/articles/56252/",
       "bucket": "cn-trend",
-      "hotspot": "机器人大规模商业化量产还有多远",
-      "source": "60s-toutiao"
+      "hotspot": "为什么中国电影再也不会出现像张艺谋、陈凯歌那样能够在一定时期作为行业标杆的好导演了？",
+      "source": "60s-zhihu"
     },
     {
-      "id": 53827,
-      "title": "1988年生作家钱佳楠，正在探索“一种能够穿越国界的世界文学” | 访谈录",
-      "publish_date": "2018-06-06",
-      "url": "https://www.qdaily.org/articles/53827/",
+      "id": 1141,
+      "title": "屏幕背后：Google Glass 是怎么变成了“死玻璃”？",
+      "publish_date": "2014-06-16",
+      "url": "https://www.qdaily.org/articles/1141/",
+      "bucket": "global-trend",
+      "hotspot": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+      "source": "hacker-news"
+    },
+    {
+      "id": 54650,
+      "title": "做若琪音响的 Rokid 发布了一款 AR 眼镜，我们体验了一下",
+      "publish_date": "2018-06-27",
+      "url": "https://www.qdaily.org/articles/54650/",
+      "bucket": "global-trend",
+      "hotspot": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
+      "source": "hacker-news"
+    },
+    {
+      "id": 47101,
+      "title": "从科幻到科学，从文学到哲学，时间到底是什么？",
+      "publish_date": "2017-11-10",
+      "url": "https://www.qdaily.org/articles/47101/",
       "bucket": "longform"
     },
     {
-      "id": 46657,
-      "title": "那些令人不解的当代艺术品的价格，到底是如何确立的？",
-      "publish_date": "2017-10-30",
-      "url": "https://www.qdaily.org/articles/46657/",
+      "id": 16353,
+      "title": "这份史上 Top 100 游戏榜单，其实是一部游戏进化史",
+      "publish_date": "2015-10-27",
+      "url": "https://www.qdaily.org/articles/16353/",
       "bucket": "longform"
     },
     {
-      "id": 50120,
-      "title": "这里是沈巷村，它是工业城市苏州的缩影",
-      "publish_date": "2018-02-11",
-      "url": "https://www.qdaily.org/articles/50120/",
+      "id": 55112,
+      "title": "1950 年代兴起的集体主义住宅，不该只是作为“历史遗留问题”被研究",
+      "publish_date": "2018-07-11",
+      "url": "https://www.qdaily.org/articles/55112/",
       "bucket": "longform"
     },
     {
-      "id": 36032,
-      "title": "美食是一门精密的理性学问？“分子料理”似乎这么认为",
-      "publish_date": "2016-12-29",
-      "url": "https://www.qdaily.org/articles/36032/",
+      "id": 60889,
+      "title": "“会聊天”是项技能，论如何优雅地开启、接住、转移话题 | 100 个生活大问题",
+      "publish_date": "2019-02-04",
+      "url": "https://www.qdaily.org/articles/60889/",
       "bucket": "longform"
     },
     {
-      "id": 41930,
-      "title": "人类如何钟情于化妆，化妆又如何影响人类？",
-      "publish_date": "2017-06-14",
-      "url": "https://www.qdaily.org/articles/41930/",
+      "id": 48137,
+      "title": "关于寻租、腐败和政府治理，我们该如何看待？",
+      "publish_date": "2017-12-11",
+      "url": "https://www.qdaily.org/articles/48137/",
       "bucket": "longform"
     },
     {
-      "id": 35928,
-      "title": "1930 年代的西班牙内战，一段被“精心伪装”的历史",
-      "publish_date": "2016-12-30",
-      "url": "https://www.qdaily.org/articles/35928/",
-      "bucket": "longform"
-    },
-    {
-      "id": 59127,
-      "title": "幼儿园老师遇到了同性恋身份的尴尬问题，并为此打了一场官司｜2018 故事⑦",
-      "publish_date": "2018-12-10",
-      "url": "https://www.qdaily.org/articles/59127/",
-      "bucket": "longform"
-    },
-    {
-      "id": 33902,
-      "title": "想读一点哲学书，这本经典著作可能是不错的入门",
-      "publish_date": "2016-10-31",
-      "url": "https://www.qdaily.org/articles/33902/",
+      "id": 40071,
+      "title": "一个有机农场，它的生意从“中国最美猪圈”开始｜有机这生意怎么样了①",
+      "publish_date": "2017-04-24",
+      "url": "https://www.qdaily.org/articles/40071/",
       "bucket": "longform"
     }
   ]
