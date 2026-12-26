@@ -1,102 +1,36 @@
 {
-  "date": "2026-12-25",
+  "date": "2026-12-26",
   "editor_id": "codex-v1",
-  "title": "从节日习俗到技术边界",
+  "title": "从未来想象到生活变迁",
   "picks": [
     {
-      "id": 19760,
-      "title": "为什么日本人爱去肯德基过圣诞节？",
-      "publish_date": "2015-12-26",
-      "url": "https://www.qdaily.org/articles/19760/",
+      "id": 34010,
+      "title": "《人类简史》的作者出了一本新书，称人类的未来是人神合一",
+      "publish_date": "2016-11-02",
+      "url": "https://www.qdaily.org/articles/34010/",
       "bucket": "cn-trend",
-      "hotspot": "圣诞节",
+      "hotspot": "人类简史作者预言AI两种结局",
       "source": "60s-weibo"
     },
     {
-      "id": 59292,
-      "title": "日本年度汉字“灾”，代表日本经历了多灾多难的一年",
-      "publish_date": "2018-12-14",
-      "url": "https://www.qdaily.org/articles/59292/",
-      "bucket": "cn-trend",
-      "hotspot": "日本将「岚」选为 2026 年度汉字，浓缩了日本怎样的年度记忆？又折射出哪些社会情绪？",
-      "source": "60s-zhihu"
-    },
-    {
-      "id": 35378,
-      "title": "关于吃和健康，蛋白质真的越多越好吗？",
-      "publish_date": "2016-12-09",
-      "url": "https://www.qdaily.org/articles/35378/",
-      "bucket": "cn-trend",
-      "hotspot": "不吃蛋白质真的无法合成肌肉吗？吃了米饭馒头不是一样有力气吗？",
-      "source": "60s-zhihu"
-    },
-    {
-      "id": 56252,
-      "title": "《影》海外口碑不俗，张艺谋借机谈了谈他的创作理念",
-      "publish_date": "2018-09-11",
-      "url": "https://www.qdaily.org/articles/56252/",
-      "bucket": "cn-trend",
-      "hotspot": "为什么中国电影再也不会出现像张艺谋、陈凯歌那样能够在一定时期作为行业标杆的好导演了？",
-      "source": "60s-zhihu"
-    },
-    {
-      "id": 1141,
-      "title": "屏幕背后：Google Glass 是怎么变成了“死玻璃”？",
-      "publish_date": "2014-06-16",
-      "url": "https://www.qdaily.org/articles/1141/",
-      "bucket": "global-trend",
-      "hotspot": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
-      "source": "hacker-news"
-    },
-    {
-      "id": 54650,
-      "title": "做若琪音响的 Rokid 发布了一款 AR 眼镜，我们体验了一下",
-      "publish_date": "2018-06-27",
-      "url": "https://www.qdaily.org/articles/54650/",
-      "bucket": "global-trend",
-      "hotspot": "Dutch court orders Meta to halt sales of smart glasses in the Netherlands",
-      "source": "hacker-news"
-    },
-    {
-      "id": 47101,
-      "title": "从科幻到科学，从文学到哲学，时间到底是什么？",
-      "publish_date": "2017-11-10",
-      "url": "https://www.qdaily.org/articles/47101/",
+      "id": 45391,
+      "title": "从 1968 年出生到现在，“我们长大的过程，是被一点点颠覆的过程” | 房子和我们的生活⑤",
+      "publish_date": "2017-09-21",
+      "url": "https://www.qdaily.org/articles/45391/",
       "bucket": "longform"
     },
     {
-      "id": 16353,
-      "title": "这份史上 Top 100 游戏榜单，其实是一部游戏进化史",
-      "publish_date": "2015-10-27",
-      "url": "https://www.qdaily.org/articles/16353/",
+      "id": 36962,
+      "title": "一个很地方很地方的口味，如何漂洋过海，并成为一种流行？| 市场发明家",
+      "publish_date": "2017-01-18",
+      "url": "https://www.qdaily.org/articles/36962/",
       "bucket": "longform"
     },
     {
-      "id": 55112,
-      "title": "1950 年代兴起的集体主义住宅，不该只是作为“历史遗留问题”被研究",
-      "publish_date": "2018-07-11",
-      "url": "https://www.qdaily.org/articles/55112/",
-      "bucket": "longform"
-    },
-    {
-      "id": 60889,
-      "title": "“会聊天”是项技能，论如何优雅地开启、接住、转移话题 | 100 个生活大问题",
-      "publish_date": "2019-02-04",
-      "url": "https://www.qdaily.org/articles/60889/",
-      "bucket": "longform"
-    },
-    {
-      "id": 48137,
-      "title": "关于寻租、腐败和政府治理，我们该如何看待？",
-      "publish_date": "2017-12-11",
-      "url": "https://www.qdaily.org/articles/48137/",
-      "bucket": "longform"
-    },
-    {
-      "id": 40071,
-      "title": "一个有机农场，它的生意从“中国最美猪圈”开始｜有机这生意怎么样了①",
-      "publish_date": "2017-04-24",
-      "url": "https://www.qdaily.org/articles/40071/",
+      "id": 63162,
+      "title": "从泰勒斯到罗尔斯，学者周濂希望描绘一幅西方哲学导游图",
+      "publish_date": "2019-04-22",
+      "url": "https://www.qdaily.org/articles/63162/",
       "bucket": "longform"
     }
   ]

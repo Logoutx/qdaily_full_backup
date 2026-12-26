@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-26",
+  "editor_id": "codex-v1",
+  "title": "从未来想象到生活变迁",
+  "picks": [
+    {
+      "id": 34010,
+      "title": "《人类简史》的作者出了一本新书，称人类的未来是人神合一",
+      "publish_date": "2016-11-02",
+      "url": "https://www.qdaily.org/articles/34010/",
+      "bucket": "cn-trend",
+      "hotspot": "人类简史作者预言AI两种结局",
+      "source": "60s-weibo"
+    },
+    {
+      "id": 45391,
+      "title": "从 1968 年出生到现在，“我们长大的过程，是被一点点颠覆的过程” | 房子和我们的生活⑤",
+      "publish_date": "2017-09-21",
+      "url": "https://www.qdaily.org/articles/45391/",
+      "bucket": "longform"
+    },
+    {
+      "id": 36962,
+      "title": "一个很地方很地方的口味，如何漂洋过海，并成为一种流行？| 市场发明家",
+      "publish_date": "2017-01-18",
+      "url": "https://www.qdaily.org/articles/36962/",
+      "bucket": "longform"
+    },
+    {
+      "id": 63162,
+      "title": "从泰勒斯到罗尔斯，学者周濂希望描绘一幅西方哲学导游图",
+      "publish_date": "2019-04-22",
+      "url": "https://www.qdaily.org/articles/63162/",
+      "bucket": "longform"
+    }
+  ]
+}
