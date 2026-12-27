@@ -1,0 +1,39 @@
+{
+  "date": "2026-12-27",
+  "editor_id": "codex-v1",
+  "title": "从城市技术到日常生活",
+  "picks": [
+    {
+      "id": 59707,
+      "title": "赶在网约车清理截止日期前，多个城市加快清退不合规车辆和司机",
+      "publish_date": "2018-12-26",
+      "url": "https://www.qdaily.org/articles/59707/",
+      "bucket": "cn-trend",
+      "hotspot": "上海近7000人赶考网约车证",
+      "source": "60s-toutiao"
+    },
+    {
+      "id": 44949,
+      "title": "伦敦警察测试了人脸识别治安系统，但却频繁抓错人",
+      "publish_date": "2017-09-08",
+      "url": "https://www.qdaily.org/articles/44949/",
+      "bucket": "global-trend",
+      "hotspot": "London's facial recognition cameras blur the lines between security and privacy",
+      "source": "hacker-news"
+    },
+    {
+      "id": 58920,
+      "title": "一场跨越时代的气象实验，天气预报是如何诞生的？",
+      "publish_date": "2018-12-04",
+      "url": "https://www.qdaily.org/articles/58920/",
+      "bucket": "longform"
+    },
+    {
+      "id": 57658,
+      "title": "金士杰：人是个演员，我只是顺便也做一下可以赚钱的，可以讨生活的演员工作 | 访谈录",
+      "publish_date": "2018-10-29",
+      "url": "https://www.qdaily.org/articles/57658/",
+      "bucket": "longform"
+    }
+  ]
+}
