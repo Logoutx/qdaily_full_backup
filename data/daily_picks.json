@@ -1,38 +1,36 @@
 {
-  "date": "2026-12-27",
+  "date": "2026-12-28",
   "editor_id": "codex-v1",
-  "title": "从城市技术到日常生活",
+  "title": "从历史转折到知识传承",
   "picks": [
     {
-      "id": 59707,
-      "title": "赶在网约车清理截止日期前，多个城市加快清退不合规车辆和司机",
-      "publish_date": "2018-12-26",
-      "url": "https://www.qdaily.org/articles/59707/",
+      "id": 4511,
+      "title": "美国解除对古巴的禁令，你还会看到什么变化？",
+      "publish_date": "2014-12-19",
+      "url": "https://www.qdaily.org/articles/4511/",
       "bucket": "cn-trend",
-      "hotspot": "上海近7000人赶考网约车证",
-      "source": "60s-toutiao"
+      "hotspot": "古巴各界反对美国对古军事威胁",
+      "source": "60s-douyin"
     },
     {
-      "id": 44949,
-      "title": "伦敦警察测试了人脸识别治安系统，但却频繁抓错人",
-      "publish_date": "2017-09-08",
-      "url": "https://www.qdaily.org/articles/44949/",
-      "bucket": "global-trend",
-      "hotspot": "London's facial recognition cameras blur the lines between security and privacy",
-      "source": "hacker-news"
-    },
-    {
-      "id": 58920,
-      "title": "一场跨越时代的气象实验，天气预报是如何诞生的？",
-      "publish_date": "2018-12-04",
-      "url": "https://www.qdaily.org/articles/58920/",
+      "id": 50503,
+      "title": "“大提琴之父”巴勃罗·卡萨尔斯，有着怎样的一生？",
+      "publish_date": "2018-02-23",
+      "url": "https://www.qdaily.org/articles/50503/",
       "bucket": "longform"
     },
     {
-      "id": 57658,
-      "title": "金士杰：人是个演员，我只是顺便也做一下可以赚钱的，可以讨生活的演员工作 | 访谈录",
-      "publish_date": "2018-10-29",
-      "url": "https://www.qdaily.org/articles/57658/",
+      "id": 42618,
+      "title": "怎样才能塑造一个“学习型社会”？这儿有一个不错的宏观视角",
+      "publish_date": "2017-07-03",
+      "url": "https://www.qdaily.org/articles/42618/",
+      "bucket": "longform"
+    },
+    {
+      "id": 56218,
+      "title": "宋念申：困扰东亚的历史认知问题，归根结底和我们如何认知“现代” 有关 | 访谈录",
+      "publish_date": "2018-09-11",
+      "url": "https://www.qdaily.org/articles/56218/",
       "bucket": "longform"
     }
   ]
