@@ -1,0 +1,37 @@
+{
+  "date": "2026-12-29",
+  "editor_id": "codex-v1",
+  "title": "从人物故事到城市记忆",
+  "picks": [
+    {
+      "id": 47731,
+      "title": "「这世界」哈里王子订婚了，他已经活成了戴妃最希望的样子",
+      "publish_date": "2017-11-29",
+      "url": "https://www.qdaily.org/articles/47731/",
+      "bucket": "cn-trend",
+      "hotspot": "哈里和梅根",
+      "source": "google-trends-HK"
+    },
+    {
+      "id": 57887,
+      "title": "从“五讲四美”到“镇魂女孩”，最近几十年人们的集体词汇都有什么变化？ | 100 个生活大问题",
+      "publish_date": "2018-11-02",
+      "url": "https://www.qdaily.org/articles/57887/",
+      "bucket": "longform"
+    },
+    {
+      "id": 48439,
+      "title": "写的是科幻，谈的是公正和人性，作家兼译者刘宇昆有一场坦然的对话",
+      "publish_date": "2017-12-26",
+      "url": "https://www.qdaily.org/articles/48439/",
+      "bucket": "longform"
+    },
+    {
+      "id": 48263,
+      "title": "一块楼顶招牌是如何出现在街头，又是如何消失的？",
+      "publish_date": "2017-12-15",
+      "url": "https://www.qdaily.org/articles/48263/",
+      "bucket": "longform"
+    }
+  ]
+}
