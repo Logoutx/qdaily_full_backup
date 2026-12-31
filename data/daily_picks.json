@@ -1,34 +1,34 @@
 {
-  "date": "2026-12-30",
+  "date": "2026-12-31",
   "editor_id": "codex-v1",
-  "title": "从城市空间到思想故事",
+  "title": "从手艺、餐桌到公共生活",
   "picks": [
     {
-      "id": 23521,
-      "title": "听说书店复苏了，大众书局这样的“老书店”能抓住机会吗？",
-      "publish_date": "2016-03-15",
-      "url": "https://www.qdaily.org/articles/23521/",
+      "id": 27435,
+      "title": "聚集了300个裁缝铺的大楼，如何成为外国人在上海的“高级定制”？",
+      "publish_date": "2016-05-28",
+      "url": "https://www.qdaily.org/articles/27435/",
       "bucket": "longform"
     },
     {
-      "id": 50947,
-      "title": "从托洛茨基到海明威，现代伊斯坦布尔是如何诞生的？",
-      "publish_date": "2018-03-08",
-      "url": "https://www.qdaily.org/articles/50947/",
+      "id": 57435,
+      "title": "牛蛙成了网红菜，它们都从哪里来的？",
+      "publish_date": "2018-10-18",
+      "url": "https://www.qdaily.org/articles/57435/",
       "bucket": "longform"
     },
     {
-      "id": 48136,
-      "title": "那座用“深圳速度”推出的设计博物馆，以及深圳的“创意野心”",
-      "publish_date": "2017-12-11",
-      "url": "https://www.qdaily.org/articles/48136/",
+      "id": 55005,
+      "title": "如何培养公民意识，怎样才能建立健全的公共讨论机制？ | 我们如何与未来相处⑫",
+      "publish_date": "2018-07-07",
+      "url": "https://www.qdaily.org/articles/55005/",
       "bucket": "longform"
     },
     {
-      "id": 54825,
-      "title": "被誉为“日本伏尔泰”的福泽谕吉，有着什么样的贡献和思维方法？",
-      "publish_date": "2018-07-02",
-      "url": "https://www.qdaily.org/articles/54825/",
+      "id": 63527,
+      "title": "“我们该如何从固化的身体和社会里跳脱出来？”一位艺术家用人工智能表演作答",
+      "publish_date": "2019-05-06",
+      "url": "https://www.qdaily.org/articles/63527/",
       "bucket": "longform"
     }
   ]
