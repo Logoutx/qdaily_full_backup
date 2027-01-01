@@ -1,0 +1,35 @@
+{
+  "date": "2027-01-01",
+  "editor_id": "codex-v1",
+  "title": "城市、食物与人的故事",
+  "picks": [
+    {
+      "id": 24141,
+      "title": "曾经被称为“北京布鲁克林”的鼓楼，如今是一副什么光景？",
+      "publish_date": "2016-03-19",
+      "url": "https://www.qdaily.org/articles/24141/",
+      "bucket": "longform"
+    },
+    {
+      "id": 56202,
+      "title": "从事地震心理救援工作带给她挫败感，但也改变了她的命运 | “十年” ⑩",
+      "publish_date": "2018-09-12",
+      "url": "https://www.qdaily.org/articles/56202/",
+      "bucket": "longform"
+    },
+    {
+      "id": 30614,
+      "title": "嗨，蟋蟀，我们把你做成能量棒怎么样？",
+      "publish_date": "2016-08-09",
+      "url": "https://www.qdaily.org/articles/30614/",
+      "bucket": "longform"
+    },
+    {
+      "id": 44756,
+      "title": "一部素材全部来自监控视频的电影，想要探讨真实的意义",
+      "publish_date": "2017-09-03",
+      "url": "https://www.qdaily.org/articles/44756/",
+      "bucket": "longform"
+    }
+  ]
+}
