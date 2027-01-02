@@ -1,0 +1,37 @@
+{
+  "date": "2027-01-02",
+  "editor_id": "codex-v1",
+  "title": "从箱根接力到城市绿地",
+  "picks": [
+    {
+      "id": 19771,
+      "title": "「日本語」箱根接力这么红，不只因为小栗旬也去啊",
+      "publish_date": "2015-12-27",
+      "url": "https://www.qdaily.org/articles/19771/",
+      "bucket": "cn-trend",
+      "hotspot": "箱根駅伝",
+      "source": "google-trends-TW"
+    },
+    {
+      "id": 24786,
+      "title": "他们改造拆迁房里的老木头，然后把时间留在了家具里丨100个有想法的人",
+      "publish_date": "2016-04-05",
+      "url": "https://www.qdaily.org/articles/24786/",
+      "bucket": "longform"
+    },
+    {
+      "id": 54588,
+      "title": "老老实实做代工的台积电，在芯片业扮演什么样的角色。为什么张忠谋退休是件大事 | 好奇心商业史",
+      "publish_date": "2018-06-25",
+      "url": "https://www.qdaily.org/articles/54588/",
+      "bucket": "longform"
+    },
+    {
+      "id": 55025,
+      "title": "如果你所在城市为绿地喷洒农药，你对它可能带来的问题了解多少？",
+      "publish_date": "2018-07-09",
+      "url": "https://www.qdaily.org/articles/55025/",
+      "bucket": "longform"
+    }
+  ]
+}
